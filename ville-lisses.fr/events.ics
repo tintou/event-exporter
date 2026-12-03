@@ -1,0 +1,378 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//event-exporter//lisses//FR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Agenda Lisses
+X-WR-TIMEZONE:Europe/Paris
+BEGIN:VTIMEZONE
+TZID:Europe/Paris
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:36402@ville-lisses.fr
+DTSTAMP:20261202T102012Z
+DTSTART;TZID=Europe/Paris:20261206T070000
+DTEND;TZID=Europe/Paris:20261206T120000
+SUMMARY:Téléthon 2026 : La boulangerie Téléthon du CMJ
+LOCATION:Maison de la Jeunesse
+CATEGORIES:Solidarité
+DESCRIPTION:Le 06 décembre 2026 de 7h à 12h\nDimanche 6 décembre\nLe Con
+ seil Municipal des Jeunes (CMJ)\, avec le soutien des boulangeries Le Fourn
+ il d’Olivier\, Ange et d’ Intermarché\, organise une vente de produits
+  de boulangerie au profit du Téléthon.\nPassez votre commande et profitez
+  d’une livraison à domicile assurée par les jeunes conseillers municipa
+ ux le dimanche 6 décembre\, entre 7h et 12h.\n📅 Les réservations sont 
+ ouvertes jusqu’au samedi 5 décembre à 19h\nPour commander : 📞 06 10 
+ 82 89 51 ou 01 69 11 40 14 – 📧 smj@ville-lisses.fr\nEn participant\, v
+ ous soutenez une belle action solidaire tout en profitant de délicieux pro
+ duits de nos artisans partenaires.\nLes formules :\nFormule complète à 7 
+ €Formule viennoise à 6 €Formule enfant à 5 €\n1 demi-baguette\n2 vi
+ ennoiseries\n1 petit pot confiture\n1 petit pot de miel\n1 jus d’orange f
+ rais (33 cl)\n1 mini beurre2 viennoiseries\n1 jus d’orange frais (33 cl)4
+  mini viennoiseries\n1 jus d’orange frais (33 cl)\n⚠️ Attention : off
+ re limitée à 120 formules – Paiement par espèces ou chèques à l’or
+ dre de l’AFM\nhttps://www.ville-lisses.fr/evenement/telethon-2026-la-boul
+ angerie-du-telethon/
+URL:https://www.ville-lisses.fr/evenement/telethon-2026-la-boulangerie-du-t
+ elethon/
+END:VEVENT
+BEGIN:VEVENT
+UID:39837@ville-lisses.fr
+DTSTAMP:20261202T102012Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20270131
+SUMMARY:Téléthon 2026 à Lisses : un élan de solidarité\, de partage et
+  de convivialité !
+CATEGORIES:Solidarité
+DESCRIPTION:Du 07 novembre 2026 au 30 janvier 2027\nChaque année\, les Lis
+ sois se mobilisent pour soutenir la recherche et les familles concernées p
+ ar les maladies génétiques. Associations\, clubs sportifs\, services muni
+ cipaux et bénévoles unissent leurs forces pour proposer un programme rich
+ e en animations\, spectacles\, défis sportifs et moments festifs. Venez no
+ mbreux participer aux événements organisés dans toute la ville et contri
+ buer\, à votre manière\, à cette belle chaîne de solidarité. L’inté
+ gralité des dons récoltés sera reversée au profit du Téléthon.\n🎉 
+ Le programme des animations\nSamedi 7 novembre à 20h\nPep’s Voice 6\, pr
+ oposé par l’association Pep’s Harmony 📍 Salle Gérard Philipe\nDima
+ nche 29 novembre\n8h à 23h : Tournoi de Poker organisé par le Poker Club 
+ de Lisses 📍 Salle Cocteau\nJeudi 3 décembre de 16h30 à 18h30\nVente de
+  crêpes à la Maison de l’Enfance\nVendredi 4 décembre\n18h à minuit :
+  Grand jeu du Loup-Garou géant organisé par le Club de Badminton de Lisse
+ s 📍 Salle de gymnastique du Long Rayage\n18h à minuit : Soirée jeux de
+  société organisé par le Club de Badminton de Lisses  📍 Grande salle 
+ du gymnase du Long Rayage\n20h à 23h30 : Soirée matchs avec le Volley-Bal
+ l Lissois 📍 Gymnase Jean Moulin\nSamedi 5 décembre\n10h à 12h : Match 
+ parents-enfants avec le Handball Club de Lisses 📍 Gymnase du Long Rayage
+ \n14h à 16h : Projection d’un court-métrage sur l’inclusion par l’A
+ LSH 📍 Salle Gérard Philipe\n15h à 17h : Tombola du Téléthon organis
+ ée par l’Association Saint-Germain 📍 Église Saint-Germain\n16h à 18
+ h : Animation solidaire défis aquatiques à la Piscine 📍Piscine du Long
+  Rayage\n17h à 21h : Loto solidaire du Téléthon 📍 Gymnase Jean Moulin
+  ☎️ Réservation : 01 71 63 11 54 ou 06 14 08 22 53\nDimanche 6 décemb
+ re\nLa Boulangerie du Téléthon\, proposée par le Conseil Municipal des J
+ eunes\nMercredi 9 décembre de 9h30 à 11h\nAteliers tournants proposés pa
+ r le service ALSH 📍 Centre Jacques Prévert\nSamedi 12 décembre de 14h 
+ à 20h\nConcours de pétanque organisé par l’AS Pétanque de Lisses 📍
+  Boulodrome\n🤸 Vendredi 29 janvier de 18h à 22h\nFête des Arts et du M
+ ouvement et tombola solidaire réunissant :Grapplisses Brazilian Jiu-Jitsu\
+ nGymnastique Sportive de Lisses\nJeunesse au Grand Cœur\nKaraté Club Liss
+ ois\nBoxing Club Lissois\nLibre Style\nLisses Sport Judo\nLisses Taekwondo\
+ n📍 Gymnase du Long Rayage\n👉  Sans oublier\, comme chaque année\, la
+  🏃‍♂️ Course du Muscle organisée par l’École Frédéric Mistra
+ l\, un bel événement placé sous le signe du sport et de la solidarité\n
+ ❤️ Ensemble pour le Téléthon !\nQue vous soyez sportif\, joueur\, dan
+ seur\, gourmand ou simple visiteur\, chaque participation compte. Rejoignez
+ -nous pour faire avancer la recherche et partager de beaux moments de solid
+ arité à Lisses ! ✨\nhttps://www.ville-lisses.fr/evenement/telethon-2026
+ /
+URL:https://www.ville-lisses.fr/evenement/telethon-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:39832@ville-lisses.fr
+DTSTAMP:20261202T102012Z
+DTSTART;TZID=Europe/Paris:20261205T160000
+DTEND;TZID=Europe/Paris:20261205T180000
+SUMMARY:Téléthon 2026 – Piscine du Long Rayage
+LOCATION:Piscine du Long Rayage
+CATEGORIES:Solidarité
+DESCRIPTION:Le 05 décembre 2026 de 16h à 18h\nDans le cadre du Téléthon
+  2026\, la Piscine du Long Rayage organise une animation solidaire le samed
+ i 5 décembre 2026\, de 16h00 à 18h00.\nAu programme :\nDe nombreux défis
+  aquatiques permettant de sensibiliser les participants aux situations de h
+ andicap\, dans un esprit de partage et de solidarité.\nhttps://www.ville-l
+ isses.fr/evenement/telethon-2026-piscine-du-long-rayage/
+URL:https://www.ville-lisses.fr/evenement/telethon-2026-piscine-du-long-ray
+ age/
+END:VEVENT
+BEGIN:VEVENT
+UID:39753@ville-lisses.fr
+DTSTAMP:20261202T102012Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261213
+SUMMARY:Marché de Noël « Lisses Enchanté » les 11 et 12 décembre
+LOCATION:Mail de l'Île de France
+CATEGORIES:Évènement
+DESCRIPTION:Du 11 au 12 décembre 2026\nÀ l’approche des fêtes de fin d
+ ’année\, la Ville de Lisses vous donne rendez-vous pour la toute premiè
+ re édition de son marché de Noël « Lisses Enchanté »\, les vendredi 1
+ 1 et samedi 12 décembre 2026\, au Mail de l’Île-de-France.\nDans une am
+ biance chaleureuse et festive\, de nombreux exposants seront présents pour
+  vous faire découvrir des produits du terroir\, des créations artisanales
+  et des idées cadeaux locales.\nLe Secours populaire participera égalemen
+ t à l’événement en organisant une collecte de jouets au profit des fam
+ illes les plus démunies\, afin de faire vivre l’esprit de solidarité pr
+ opre à cette période de l’année.\nTout au long du week-end\, de nombre
+ uses animations viendront enrichir ce rendez-vous festif. Les visiteurs pou
+ rront profiter des stands de restauration\, découvrir les produits des exp
+ osants et dénicher des idées cadeaux originales. Un carrousel\, des balad
+ es en calèche\, des animations pour petits et grands ainsi que des rencont
+ res avec le Père Noël viendront compléter le programme.\nLes festivités
+  débuteront le vendredi à partir de 17h avec l’inauguration officielle 
+ du marché de Noël\, suivie de l’illumination du sapin en présence du P
+ ère Noël et des enfants. Les visiteurs pourront ensuite flâner dans les 
+ allées du marché et profiter des animations jusqu’à 22h.\nLe samedi\, 
+ le marché ouvrira ses portes dès 10h. Tout au long de la journée\, les f
+ amilles pourront participer aux animations proposées\, assister aux specta
+ cles de rue et partager des moments privilégiés avec le Père Noël.\nTem
+ ps fort de ce week-end féérique\, une retraite aux lampions s’élancera
+  à 19h avant un feu d’artifice\, tiré à 20h au lac Léonard-de-Vinci\,
+  qui viendra clôturer cette première édition du marché de Noël « Liss
+ es Enchanté » dans une ambiance magique et conviviale.\nUn programme rich
+ e en spectacles et animations sur deux jours\nVendredi 11 décembre :\n17h 
+    : Ouverture et inauguration officielle du marché de Noël\n17h15 : Arri
+ vée du Père Noël\n17h15 : Illumination du sapin avec le Père Noël et l
+ es enfants\n17h20 : Flash mob de Noël animé par Élodie et Pauline\n17h30
+  : Ouverture des stands\, de l’espace du Père Noël et du carrousel\n17h
+ 30 : Exposition du village de Noël de Monsieur Fovet\n18h     : « Jouons 
+ en famille » dans le hall du Centre culturel\n18h-19h30 : Mme Odile Demoug
+ in\, conteuse animera une séance de lecture de contes à l’auditorium du
+  Centre culturel\n22h    : Fermeture du marché\nSamedi 12 décembre :\n10h
+  : Ouverture du marché\n10h à 12h : Décoration de sablés de Noël\, cr
+ éation de sucettes en chenilles à tortiller\, réalisation de petits sapi
+ ns en origami\n10h30 à 11h30 : Distribution de chocolats aux enfants lisso
+ is\n10h à 12h : Carrousel\n10h à 18h : Exposition du village de Noël de 
+ Monsieur Fovet\n13h à 16h : Décoration de sablés de Noël\, création de
+  sucettes en chenilles à tortiller\, réalisation de petits sapins en orig
+ ami\n13h à 16h : Promenades en calèche pour le public\n14h à 15h30 : Dis
+ tribution de chocolats aux enfants lissois\n14h à 14h45 : Groupe Cosy-Swin
+ g Factory (Jazz en déambulation )\n14h30 à 18h30 : Carrousel\n16h à 16h4
+ 5 : Groupe Cosy-Swing Factory\n16h à 17h30 : Spectacle tout public (à par
+ tir de 8 ans) proposé par la médiathèque Colette : « Une fois pour tout
+ e… » de Catherine Pallaro. Sur réservation auprès de la Médiathèque 
+ Colette au 01 69 11 48 80\n17h à 19h : Promenades en calèche pour le publ
+ ic\n Temps forts de la soirée\n18h45 : Distribution des lampions\n19h : Re
+ traite aux lampions (départ Long Rayage\, arrivée au lac Léonard-de-Vinc
+ i) accompagnée du Père Noël et du Groupe Cosy-Swing Factory\n20h : Feu d
+ ’artifice au lac Léonard-de-Vinci\n20h : Clôture du marché\nhttps://ww
+ w.ville-lisses.fr/evenement/marche-de-noel-lisses-enchante-les-11-et-12-dec
+ embre/
+URL:https://www.ville-lisses.fr/evenement/marche-de-noel-lisses-enchante-le
+ s-11-et-12-decembre/
+END:VEVENT
+BEGIN:VEVENT
+UID:20753@ville-lisses.fr
+DTSTAMP:20261202T102012Z
+DTSTART;TZID=Europe/Paris:20261205T160000
+SUMMARY:Téléthon 2026 : Loto Solidaire
+LOCATION:Gymnase Jean Moulin\, Salle Gérard Philipe
+CATEGORIES:Solidarité
+DESCRIPTION:Le 05 décembre 2026 à 16h\nRendez-vous en famille ou entre am
+ is le samedi 5 décembre pour un loto exceptionnel au profit du Téléthon\
+ , gymnase Jean Moulin\nOuverture des portes à 16h\nDébut des parties à 1
+ 7h\nBuvette et restauration sur place\n Participation :\n1 carton : 4€\n3
+  cartons : 10€\n5 cartons : 15€\nÀ la clé de nombreux lots à gagner 
+ !!! (Téléviseur\, machine à café Dolce Gusto\, soins bien être\,  Air 
+ Fryer\, bons repas\, bons d’achat et plein d’autres surprises…..)\nUn
+ iquement sur réservation du lundi au vendredi de 8h30 à 17h30 au 01 71 63
+  11 54 / 06 14 08 22 53  (Attention places limitées)\nJouons pour la reche
+ rche\nTous les bénéfices seront intégralement reversés à l’AFM Tél
+ éthon\nhttps://www.ville-lisses.fr/evenement/telethon-2026-loto-solidaire/
+URL:https://www.ville-lisses.fr/evenement/telethon-2026-loto-solidaire/
+END:VEVENT
+BEGIN:VEVENT
+UID:34753@ville-lisses.fr
+DTSTAMP:20261202T102012Z
+DTSTART;VALUE=DATE:20261005
+DTEND;VALUE=DATE:20270629
+SUMMARY:Ateliers santé (Alzheimer)
+LOCATION:Centre communal d'action social
+CATEGORIES:Santé
+DESCRIPTION:Du 05 octobre 2026 au 28 juin 2027 les lundis de 9h45 à 11h45\
+ nDans le cadre de sa politique de prévention\, la Municipalité et France 
+ Alzheimer vous proposent :\nDes ateliers gratuits de mobilisation cognitive
+  à destination des malades atteints de la maladie d’Alzheimer ou d’une
+  maladie apparentée\nDes ateliers gratuits de gestions du stress et des é
+ motions à destination des aidants\nSur inscriptions auprès de France Alzh
+ eimer au 01 60 88 20 07\nAtelier de mobilisation cognitive – Salle des é
+ lus – 24 rue des Malines –  Les lundis de 9h45 à 11h45\nCet atelier pe
+ ut accueillir entre 04 à 08 participants atteints de la maladie d’Alzhei
+ mer ou d’une maladie apparentée à un stade débutant à modéré. Ce de
+ rnier à lieu sur une durée de 02h00\, une fois tous les 15 jours\, avec u
+ n groupe fixe. Il est animé par un binôme psychologue (spécialisée en n
+ europsychologie ou en gérontologie) et une bénévole formée par l’Unio
+ n nationale. Les objectifs sont donc de travailler les fonctions cognitives
+  actuelles\, de favoriser la vie sociale et ainsi de retrouver l’estime e
+ t la confiance en soi.\nAtelier de gestion du stress et des émotions – S
+ alle de danse – 24 rue des Malines –  Les lundis de 9h45 à 11h45\nIl a
+  pour but d’offrir un temps de répit aux aidants face au stress et à l
+ ’épuisement que peut engendrer l’accompagnement d’un proche atteint 
+ de la maladie d’Alzheimer ou d’une maladie apparentée. Ce dernier est 
+ animé par une psychologue et une sophrologue\, spécialisées dans la mala
+ die d’Alzheimer. Cet atelier permet de réduire également le stress et d
+ ’amener progressivement l’aidant vers un état de bien-être\, par la r
+ elaxation. Il permettra aussi un temps d’échange et de partage\, suivi d
+ ’exercices de relaxation contre le stress.\nhttps://www.ville-lisses.fr/e
+ venement/ateliers-sante-alzheimer/
+URL:https://www.ville-lisses.fr/evenement/ateliers-sante-alzheimer/
+END:VEVENT
+BEGIN:VEVENT
+UID:39261@ville-lisses.fr
+DTSTAMP:20261202T102012Z
+DTSTART;TZID=Europe/Paris:20270530T170000
+SUMMARY:Quatuor Antarès
+LOCATION:Eglise Saint-Germain
+CATEGORIES:Culture
+DESCRIPTION:Le 30 mai 2027 17h\nLe Dimanche 30 mai à 17h00 à Église Sain
+ t-Germain\, venez découvrir un ensemble d’exception né de la rencontre 
+ entre les traditions musicales françaises et italiennes. Depuis plus de 25
+  ans\, le Quatuor Antarès partage avec passion les plus belles œuvres du 
+ répertoire classique et romantique.\nAu programme : Mozart\, Beethoven et 
+ Brahms.\nUn moment musical riche en émotions et en partage à ne pas manqu
+ er.\nhttps://www.ville-lisses.fr/evenement/quatuor-antares/
+URL:https://www.ville-lisses.fr/evenement/quatuor-antares/
+END:VEVENT
+BEGIN:VEVENT
+UID:39189@ville-lisses.fr
+DTSTAMP:20261202T102012Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270330
+SUMMARY:Exposition : Comprendre\, découvrir et agir dans le monde numériq
+ ue
+LOCATION:Centre Culturel Jean Cocteau
+CATEGORIES:Culture
+DESCRIPTION:Du 01 au 29 mars 2027\nMois thématique\nLe numérique fait auj
+ ourd’hui partie intégrante de notre quotidien : information\, culture\, 
+ communication\, apprentissage ou encore démarches administratives.\nA trav
+ ers ce mois thématique consacré à la Culture et au Numérique\, la munic
+ ipalité vous invite à explorer les enjeux\, les opportunités et les déf
+ is de notre société connectée ainsi que l’impact du numérique sur la 
+ création artistique ou sur notre liberté.\nAutour d’une exposition déd
+ iée à la liberté numérique et aux logiciels libres\, le Centre culturel
+  propose pendant un mois des ateliers\, conférences et projections traitan
+ t l’impact du numérique\, de l’intelligence artificielle et de ses eff
+ ets sur la société\, entre dématérialisation\, déshumanisation et cré
+ ation artistique.\nQue vous soyez curieux\, passionné\, débutant ou utili
+ sateur confirmé\, ce mois thématique est l’occasion de mieux comprendre
+  les transformations numériques qui façonnent notre société et de deven
+ ir un citoyen éclairé dans un monde toujours plus connecté.\nhttps://www
+ .ville-lisses.fr/evenement/exposition-comprendre-decouvrir-et-agir-dans-le-
+ monde-numerique/
+URL:https://www.ville-lisses.fr/evenement/exposition-comprendre-decouvrir-e
+ t-agir-dans-le-monde-numerique/
+END:VEVENT
+BEGIN:VEVENT
+UID:39184@ville-lisses.fr
+DTSTAMP:20261202T102012Z
+DTSTART;TZID=Europe/Paris:20270226T203000
+SUMMARY:Chanson « Le Cabaret des Oublié.e.s »
+LOCATION:Salle Gérard Philipe
+CATEGORIES:Culture
+DESCRIPTION:Le 26 février 2027 à 20h30\nDans un cabaret coloré\, poétiq
+ ue et lumineux\, le patron et ses trois artistes féministes (dont un chien
+ )\, racontent l’injustice\, la misère\, les luttes des femmes\, l’escl
+ avage\, la destruction des ressources…\nAccordéon\, violon\, percussions
+ \, banjolélé et autres bizarreries instrumentales composent les différen
+ ts tableaux de ce cabaret de masques.\n Les quatre personnages\, aux costum
+ es chatoyants et aux caractères bien trempés\, dénoncent l’injustice e
+ n chansons\, se chamaillent\, dansent et nous font passer par toutes les co
+ uleurs de l’émotion.\nLe patron de ce cabaret sera vite débordé par se
+ s artistes femmes\, qui prendront le pouvoir et se feront une joie de le ch
+ anter sur tous les tons.\nDe Beyoncé à Anne Sylvestre\, en passant par Pi
+ erre Perret ou encore les Vulves assassines\, le répertoire est large\, ac
+ tuel.\nQuatre voix harmonisées pour nous faire rire et réfléchir le temp
+ s d’un spectacle.\nDans ce cabaret des Oublié.e.s on regarde le monde d
+ ’aujourd’hui avec poésie et humanité\, le poing levé.\nhttps://www.v
+ ille-lisses.fr/evenement/chanson/
+URL:https://www.ville-lisses.fr/evenement/chanson/
+END:VEVENT
+BEGIN:VEVENT
+UID:39178@ville-lisses.fr
+DTSTAMP:20261202T102012Z
+DTSTART;TZID=Europe/Paris:20270110T170000
+SUMMARY:Concert : Sine-Cum
+LOCATION:Eglise Saint-Germain
+CATEGORIES:Culture
+DESCRIPTION:Le 10 janvier 2027 à 17h\n« Chemins »\nL’association Sine-
+ Cum fait rayonner la musique ancienne en s’appuyant sur des sources rigou
+ reuses. Elle invite le public à explorer un répertoire riche et varié\, 
+ couvrant près de 600 ans d’histoire.\nLa musique médiévale\, au coeur 
+ de leur projet\, offre une diversité fascinante : polyphonies vocales et i
+ nstrumentales\, chants sacrés\, mais aussi musiques profanes\, chansons de
+  troubadours et trouvères\, ou encore chansons à danser.\nLeurs programme
+ s puisent leur inspiration dans les manuscrits utilisés dans les églises\
+ , ainsi que dans les mélodies populaires de l’époque.\n« Chemins » re
+ prend les chants de pèlerinage sur les routes de l’Essonne et au-delà. 
+ Il puise dans le répertoire des monodies et polyphonies inspirées des cha
+ nts des pèlerins de Saint-Jacques-de-Compostelle\, qui traversaient le dé
+ partement.\nUne expérience musicale voyageuse\, évoquant les pas et les d
+ anses des pèlerins à travers les siècles.\nhttps://www.ville-lisses.fr/e
+ venement/concert-sine-cum/
+URL:https://www.ville-lisses.fr/evenement/concert-sine-cum/
+END:VEVENT
+BEGIN:VEVENT
+UID:39175@ville-lisses.fr
+DTSTAMP:20261202T102012Z
+DTSTART;TZID=Europe/Paris:20261213T170000
+SUMMARY:Concert : Quatuor Voce
+CATEGORIES:Culture
+DESCRIPTION:Le 13 décembre 2026 à 17h\n« Figure argentines »\nQuatuor 
+ à cordes inventif et généreux\, les Voce créent depuis 20 ans un chemin
+  artistique hors des sentiers battus\, multipliant les aventures au croisem
+ ent des esthétiques et des disciplines.\n Après « Ceci n’est pas un ta
+ ngo »\, ils poursuivent l’exploration des mondes sonores argentins trave
+ rsés par des figures d’hier et d’aujourd’hui.\nAux côtés de leur c
+ omplice de haut vol\, le bandéoniste Jean-Baptiste Henry et du grand guita
+ riste Pablo Marquez\, ils questionnent des chefs-d’œuvre d’Alberto Gin
+ astera en associant à cette figure tutélaire une nouvelle génération de
+  compositeurs comme Fernando Fiszbein et Gabriel Sivak.\nAvec ces figures A
+ rgentines\, les artistes mêlent ingénieusement inspirations savantes et p
+ opulaires\, œuvres originales\, créations ou relectures de thèmes tradit
+ ionnels.\nhttps://www.ville-lisses.fr/evenement/concert-quatuor-voce/
+URL:https://www.ville-lisses.fr/evenement/concert-quatuor-voce/
+END:VEVENT
+BEGIN:VEVENT
+UID:39172@ville-lisses.fr
+DTSTAMP:20261202T102012Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Conte musical : Mutine la lutine
+LOCATION:Salle Gérard Philipe
+CATEGORIES:Culture
+DESCRIPTION:Le 06 décembre 2026\nNoël des enfants\nMutine est une lutine 
+ maladroite\, pleine d’entrain\, elle sait mettre l’ambiance là où ell
+ e passe\, mais n’est pas très douée pour attribuer les bons cadeaux aux
+  enfants.\nLe Père Noël se voit obligé de lui confier une mission des pl
+ us délicate \; trouver le cadeau parfait pour Timéo qui ne croit plus en 
+ la magie de Noël.\nSi elle échoue\, Mutine devra assumer ses erreurs et p
+ artir en stage chez les pingouins.\nElle ne pourra accomplir cette quête q
+ u’avec l’aide des enfants !\nArriveront-ils à empêcher que Mutine ne 
+ soit envoyée au pays des pingouins et à insuffler un peu de magie de Noë
+ l à Timéo ?\nSpectacle gratuit réservé aux enfants de Lisses – Invita
+ tions distribuées dans les écoles\nhttps://www.ville-lisses.fr/evenement/
+ conte-musical-mutine-la-lutine/
+URL:https://www.ville-lisses.fr/evenement/conte-musical-mutine-la-lutine/
+END:VEVENT
+END:VCALENDAR

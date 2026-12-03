@@ -1,0 +1,569 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//event-exporter//bondoufle//FR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Agenda Bondoufle
+BEGIN:VEVENT
+UID:15553@ville-bondoufle.fr
+DTSTAMP:20261202T091616Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Entre buttes et jardins – randonnée nocturne au profit du télé
+ thon
+LOCATION:Espace Culturel Thierry Le Luron\, Rue de Villeroy\, Bondoufle\, F
+ rance
+DESCRIPTION:Vendredi 4 décembre 2026\nEntre buttes et jardins (randonnée
+  nocturne pour les plus de 12 ans) proposée par la Gym Volontaire\nHoraire
+ s : rendez-vous à 17h45\nLieu : Espace Thierry Le Luron\nTarif : 5 € 
+ (Inscription obligatoire)\nhttps://www.billetweb.fr/entrebuttesetjardins
+URL:https://www.ville-bondoufle.fr/evenement/entre-buttes-et-jardins-randon
+ nee-nocturne-au-profit-du-telethon/
+END:VEVENT
+BEGIN:VEVENT
+UID:15539@ville-bondoufle.fr
+DTSTAMP:20261202T091616Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:Escape game : Traqueurs d’infox
+LOCATION:Médiathèque Joséphine Baker\, Rue Madeleine Perrinot\, Bondoufl
+ e\, France
+DESCRIPTION:Saurez-vous démêler le vrai du faux ? Animé par le Musée fr
+ ançais de la photographie\, cet atelier ludique prenant la forme d’un es
+ cape game vous donne les clés pour décrypter les fake news et comprendr
+ e l’impact des images générées par intelligence artificielle.\nQuand ?
+  Mercredi 24 février à 14h30\nPour qui ? À partir de 12 ans\nOù ? M
+ édiathèque Joséphine Baker
+URL:https://www.ville-bondoufle.fr/evenement/escape-game-traqueurs-dinfox/
+END:VEVENT
+BEGIN:VEVENT
+UID:15534@ville-bondoufle.fr
+DTSTAMP:20261202T091616Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Éveil artistique : Les contes en lumière
+LOCATION:Médiathèque Joséphine Baker\, Rue Madeleine Perrinot\, Bondoufl
+ e\, France
+DESCRIPTION:Un moment suspendu tout en douceur pour les plus jeunes : Flore
+ nce Desnouveaux et Anne-Laure Guéry proposent une rencontre poétique mêl
+ ant photographie et jeux de lumière\, spécialement pensée pour l’évei
+ l des tout-petits.\nQuand ? Mercredi 6 janvier à 10h30\nPour qui ? Enfan
+ ts de 0 à 3 ans\nOù ? Médiathèque Joséphine Baker
+URL:https://www.ville-bondoufle.fr/evenement/eveil-artistique-les-contes-en
+ -lumiere/
+END:VEVENT
+BEGIN:VEVENT
+UID:15531@ville-bondoufle.fr
+DTSTAMP:20261202T091616Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Atelier créatif : Fabrique à histoires tactiles
+LOCATION:Médiathèque Joséphine Baker\, Rue Madeleine Perrinot\, Bondoufl
+ e\, France
+DESCRIPTION:Lire avec les doigts\, c’est toute une aventure ! Accompagné
+ s par un intervenant de la maison d’édition Les Doigts Qui Rêvent\, ve
+ nez imaginer et fabriquer votre propre livre à toucher. Un atelier créati
+ f et sensoriel unique !\nQuand ? Mercredi 9 décembre à 14h30\nPour qui ?
+  À partir de 8 ans\nOù ? Médiathèque Joséphine Baker
+URL:https://www.ville-bondoufle.fr/evenement/atelier-creatif-fabrique-a-his
+ toires-tactiles/
+END:VEVENT
+BEGIN:VEVENT
+UID:15528@ville-bondoufle.fr
+DTSTAMP:20261202T091616Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Spectacle & initiation : Le voyage d’Aaron
+LOCATION:Médiathèque Joséphine Baker\, Rue Madeleine Perrinot\, Bondoufl
+ e\, France
+DESCRIPTION:À l’occasion des Pépites de décembre\, la compagnie Ostar
+ a fait escale à la médiathèque pour initier les jeunes oreilles à la ma
+ gie de l’opéra ! Une belle découverte artistique qui se prolongera par 
+ un temps d’initiation ludique après la représentation.\nQuand ? Mercre
+ di 16 décembre à 10h\nPour qui ? Enfants de 4 à 8 ans\nOù ? Médiath
+ èque Joséphine Baker
+URL:https://www.ville-bondoufle.fr/evenement/spectacle-initiation-le-voyage
+ -daaron/
+END:VEVENT
+BEGIN:VEVENT
+UID:15525@ville-bondoufle.fr
+DTSTAMP:20261202T091616Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270221
+SUMMARY:Exposition : Je FALC\, donc je lis !
+LOCATION:Médiathèque Joséphine Baker\, Rue Madeleine Perrinot\, Bondoufl
+ e\, France
+DESCRIPTION:Rendre la lecture et l’information accessibles à tous : c’
+ est tout l’enjeu de la méthode FALC (Facile à Lire et à Comprendre). V
+ enez découvrir cette exposition innovante conçue par Mes Mains en Or en
+  co-construction avec l’Association Trisomie 21\, pour sensibiliser petit
+ s et grands à l’accessibilité cognitive. En partenariat avec la MDE.\nQ
+ uand ? Du 16 janvier au 20 février\nPour qui ? Tout public\nOù ? Médi
+ athèque Joséphine Baker
+URL:https://www.ville-bondoufle.fr/evenement/exposition-je-falc-donc-je-lis
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:15521@ville-bondoufle.fr
+DTSTAMP:20261202T091616Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270228
+SUMMARY:Atelier créatif : Bobine et papotage
+LOCATION:Médiathèque Joséphine Baker\, Rue Madeleine Perrinot\, Bondoufl
+ e\, France
+DESCRIPTION:Que vous souhaitiez découvrir les bases de la couture ou parta
+ ger vos astuces de pro\, rejoignez-nous pour un moment convivial et solidai
+ re ! Vos créations contribueront à enrichir une malle sensorielle destin
+ ée aux bébés lecteurs de la médiathèque. Débutants et confirmés sont
+  les bienvenus.\nQuand ? Mercredi 20 janvier et samedi 27 février\, de 10
+ h30 à 12h\nPour qui ? Public adulte\nOù ? Médiathèque Joséphine Bake
+ r
+URL:https://www.ville-bondoufle.fr/evenement/atelier-creatif-bobine-et-papo
+ tage/
+END:VEVENT
+BEGIN:VEVENT
+UID:15518@ville-bondoufle.fr
+DTSTAMP:20261202T091616Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Les Mélodies de la toute toute toute petite Koumamour
+LOCATION:Médiathèque Joséphine Baker\, Rue Madeleine Perrinot\, Bondoufl
+ e\, France
+DESCRIPTION:Plongez dans un univers doux et poétique avec la compagnie Bet
+ ula Lenta ! Ce conte chorégraphique et musical invite les tout-petits à e
+ xplorer la nature à travers le monde merveilleux de la minuscule Koumamour
+ .\nQuand ? Mercredi 10 février à 10h30\nPour qui ? Enfants de 0 à 3 an
+ s\nOù ? Médiathèque Joséphine Baker\nInfos & réservation : Sur inscr
+ iption au 01 74 57 50 01
+URL:https://www.ville-bondoufle.fr/evenement/les-melodies-de-la-toute-toute
+ -toute-petite-koumamour/
+END:VEVENT
+BEGIN:VEVENT
+UID:15398@ville-bondoufle.fr
+DTSTAMP:20261202T091616Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20270117
+SUMMARY:Exposition “Un monde derrière tes sens”
+LOCATION:Médiathèque Joséphine Baker\, Rue Madeleine Perrinot\, Bondoufl
+ e\, France
+DESCRIPTION:La Médiathèque Joséphine Baker vous donne rendez-vous pour s
+ on nouvel événement culturel\, intitulé « Un monde derrière tes sens 
+ ». Cette exposition inédite se déroulera du 8 décembre au 16 janvier.\n
+ Explorer le connu pour découvrir l’ailleurs Ce projet est le fruit d’
+ une belle initiative locale : il s’agit de la restitution d’un atelier 
+ sensoriel organisé en lien avec les élèves du collège Charles Péguy de
+  Bondoufle. Les visiteurs sont invités à venir éveiller leurs sens et à
+  découvrir le monde sous un nouvel angle.\nInformations pratiques :\nDates
+  : Du 8 décembre au 16 janvier.\nHoraires : L’exposition est accessibl
+ e librement sur les heures d’ouverture de la médiathèque.\nEn savoir pl
+ us : Rendez-vous sur le site officiel mediatheques.grandparissud.fr.\nCet 
+ événement est organisé avec le soutien et la participation de l’Univer
+ sité Paris\, du CNL et de Des Créations.
+URL:https://www.ville-bondoufle.fr/evenement/exposition-un-monde-derriere-t
+ es-sens/
+END:VEVENT
+BEGIN:VEVENT
+UID:15280@ville-bondoufle.fr
+DTSTAMP:20261202T091616Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261107
+SUMMARY:Jonathan Fournel – Les Concerts de Poche
+LOCATION:Salles des Fêtes\, Rue de Villeroy\, Bondoufle\, France
+DESCRIPTION:La Ville de Bondoufle a l’immense plaisir d’accueillir un 
+ événement musical de premier plan le vendredi 6 novembre à 20h à la sal
+ le des fêtes. En partenariat avec l’association Les Concerts de Poche\,
+  et Grand Paris Sud nous aurons le privilège de recevoir le pianiste prodi
+ ge Jonathan Fournel.\nUn concert de classe mondiale près de chez vous \n
+ Gagnant du prestigieux Concours Reine Élisabeth\, Jonathan Fournel est rec
+ onnu pour sa virtuosité éclatante et sa profonde sensibilité musicale. C
+ e récital de piano est une occasion rare d’entendre un artiste de cette 
+ envergure se produire en plein cœur de notre commune. Laissez-vous transpo
+ rter par un programme musical envoûtant\, pensé pour les mélomanes avert
+ is comme pour les néophytes !\nLe concept des Concerts de Poche \nLa dém
+ arche des Concerts de Poche est simple et généreuse : emmener les plus 
+ grands interprètes de la musique classique\, du jazz ou de l’opéra au p
+ lus près des habitants\, dans une ambiance conviviale et de proximité.\nI
+ nformations pratiques :\nDate : Vendredi 6 novembre\nHeure : 20h\nLieu :
+  Salle des fêtes Francis Chouat\nArtiste : Jonathan Fournel (Piano)\nRé
+ servations : Les places pour ce concert exceptionnel étant limitées\, no
+ us vous invitons à réserver vos billets sans tarder ! 👉 Billetterie e
+ n ligne sur le site des Concerts de Poche ou par téléphone au 06 76 61 83
+  91\n			    	Ateliers\nEn amont du concert\, deux journées d’ateliers Mu
+ sique en chantier sont menées dans différentes structures de Bondoufle et
+  d’autres communes de Grand Paris Sud\, par un pianiste et un comédien. 
+ En plus de découvrir en avant-première le répertoire du concert\, les pa
+ rticipants sont invités à créer leur propre musique à partir d’une hi
+ stoire imaginée collectivement. Se mettant ainsi dans la peau d’un compo
+ siteur\, ils ébauchent tous ensemble la création d’une petite œuvre et
+ \, qui sait\, d’une petite sonate ?\nUn atelier ouvert à tous aura lieu 
+ le mercredi 4 novembre à la médiathèque Joséphine Baker.\nRenseignement
+ s et inscription : helene.hitier@concertsdepoche.com – 06 08 11 44 33\nPh
+ oto : © Marco Boggreve
+URL:https://www.ville-bondoufle.fr/evenement/jonathan-fournel-les-concerts-
+ de-poche/
+END:VEVENT
+BEGIN:VEVENT
+UID:15252@ville-bondoufle.fr
+DTSTAMP:20261202T091616Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20270614
+SUMMARY:Atelier de danses traditionnelles
+LOCATION:41 Rue Charles de Gaulle\, Bondoufle\, France
+DESCRIPTION:Venez danser et partager un moment convivial tout en soutenant 
+ une belle cause. L’association Les Amis de Kontum\, organise un atelier 
+ mensuel de danses traditionnelles à Bondoufle. Cet événement solidaire e
+ st organisé au profit d’un foyer de jeunes filles au Vietnam.\nAu progra
+ mme :\nAnimation : Les séances seront animées par Lucien Dauzet.\nMusiq
+ ue en direct : Vous danserez au rythme de musiciens talentueux tels qu’
+ Électron libre et Chantôme.\nInformations pratiques :\nLieu : Salle Ma
+ lraux\, 41 rue Charles de Gaulle – 91070 Bondoufle.\nHoraires : Tous les
+  ateliers se déroulent l’après-midi\, de 14h à 17h.\nCalendrier des s
+ éances :\n13 décembre 2026\n24 janvier 2027\n28 février 2027\n21 mars 20
+ 27\n24 avril 2027\n23 mai 2027\n13 juin 2027\nTarifs : Deux formules sont 
+ proposées selon vos envies :\nFormule avec inscription : 30 Euros + 5 Eur
+ os à chaque séance.\nFormule ponctuelle : 10 Euros à chaque séance (sa
+ ns inscription).\nInscription et contact : Pour vous inscrire ou obtenir p
+ lus d’informations\, veuillez contacter le 06 82 86 11 34
+URL:https://www.ville-bondoufle.fr/evenement/atelier-de-danses-traditionnel
+ les/
+END:VEVENT
+BEGIN:VEVENT
+UID:15241@ville-bondoufle.fr
+DTSTAMP:20261202T091616Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261218
+SUMMARY:La Parent’aise
+LOCATION:Bondoufle\, France
+DESCRIPTION:Être parent\, c’est une belle aventure… mais on a parfois 
+ bien besoin de souffler et d’échanger ! \nPour vous accompagner au quoti
+ dien et vous soutenir dans votre rôle\, la Ville de Bondoufle est fière d
+ e lancer « La Parent’aise » : des moments dédiés à l’écoute\, a
+ u partage et au soutien pour tous les parents et futurs parents.\nAu progra
+ mme des prochaines semaines :\n24 novembre : Conférence sur le thème de 
+ “l’organisation familiale”\n5 décembre : Conférence sur le thème d
+ e “l’hypersensibilité”\n17 décembre : Conférence sur le thème de 
+ “la charge mentale des parents”\nUn service de garderie sera proposé s
+ ur tous les événements à l’exception de celui du 7 novembre.\n			    	
+ Événements sur inscription.\nRestez connectés\, d’autres dates et év
+ énements arrivent très vite !
+URL:https://www.ville-bondoufle.fr/evenement/la-parentaise/
+END:VEVENT
+BEGIN:VEVENT
+UID:15196@ville-bondoufle.fr
+DTSTAMP:20261202T091616Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261220
+SUMMARY:Exposition : “Mon petit point m’a dit…”
+LOCATION:Médiathèque Joséphine Baker\, Rue Madeleine Perrinot\, Bondoufl
+ e\, France
+DESCRIPTION:Dans le cadre du projet « Lire autrement » de la médiathèqu
+ e Joséphine Baker\, venez expérimenter et comprendre comment se construit
+  et se lit l’alphabet braille grâce à des modules tactiles du 24 novemb
+ re au 19 décembre.\nLaissez vos sens vous guider à travers une découvert
+ e tactile unique\, entre textures chaudes\, écailleuses\, piquantes et gra
+ nuleuses !\nPour les adultes et les enfants à partir de 7 ans – Aux heu
+ res d’ouverture
+URL:https://www.ville-bondoufle.fr/evenement/exposition-mon-petit-point-ma-
+ dit/
+END:VEVENT
+BEGIN:VEVENT
+UID:15192@ville-bondoufle.fr
+DTSTAMP:20261202T091616Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Spectacle : Fables en FALC !
+LOCATION:Médiathèque Joséphine Baker\, Rue Madeleine Perrinot\, Bondoufl
+ e\, France
+DESCRIPTION:Samedi 5 décembre à 15h\, la compagnie Zig Zag vous présente
+  son spectacle Fables\, une adaptation théâtrale des célèbres Fables d
+ e Jean de La Fontaine en version FALC (Facile à Lire et à Comprendre).\
+ nPublic : À partir de 6 ans\nEntrée : Sur inscription au 01 74 57 50 0
+ 1
+URL:https://www.ville-bondoufle.fr/evenement/spectacle-fables-en-falc/
+END:VEVENT
+BEGIN:VEVENT
+UID:15170@ville-bondoufle.fr
+DTSTAMP:20261202T091616Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+SUMMARY:Complet – Réveillon du Nouvel An 2026
+LOCATION:Salles des Fêtes\, Rue de Villeroy\, Bondoufle\, France
+DESCRIPTION:Cet événement affiche complet. Merci de votre compréhension.
+ \nLe Comité des Fêtes de Bondoufle vous invite à une soirée d’excepti
+ on pour clôturer l’année en beauté à la Salle des Fêtes. Préparez-v
+ ous pour un réveillon inoubliable mêlant dîner gastronomique\, spectacle
+  étincelant et dancefloor !\nAu programme de cette soirée de gala (de 19h
+  à 2h) :\nMusique Live : L’orchestre DS LIVE et ses 6 musiciens enfla
+ mmeront la piste avec un répertoire 100% festif (Pop\, Rock\, Disco\, Ann
+ ées 80\, Latino\, Dance…).\nSpectacle Cabaret : Laissez-vous éblouir p
+ ar la troupe Les Allumettes pour des tableaux cabaret pleins d’éclat.\
+ nUn menu de fête raffiné :\nAccueil : Cocktail de bienvenue (avec ou san
+ s alcool) et ses 6 bouchées artisanales.\nEntrée : Dôme de saumon gravl
+ ax maison\, crème légère au citron et à l’aneth\, jeunes pousses.\nTr
+ adition : Trou normand au sorbet pomme et Calvados (alternative sans alcoo
+ l disponible).\nPlat (au choix) : Suprême de volaille fermière (sauce fo
+ restière aux morilles) OU Dos de cabillaud rôti (sauce Champagne)\, acc
+ ompagnés d’un écrasé de pommes de terre et légumes d’hiver.\nFin de
+  repas : Assiette de fromages affinés sur mesclun\, suivie d’un entreme
+ ts pâtissier exclusif “Douceur de la Saint-Sylvestre”.\nInformations p
+ ratiques :\nDate : Jeudi 31 décembre 2026\nLieu : Salle des Fêtes de Bo
+ ndoufle\nTarif : 90 € TTC / personne\nRéservations : Contactez directe
+ ment le Comité des Fêtes au 06 68 92 63 20.\nNe tardez pas à réserver 
+ vos places pour venir fêter la nouvelle année dans une ambiance chaleureu
+ se et dansante jusqu’au bout de la nuit ! 🥂🎉
+URL:https://www.ville-bondoufle.fr/evenement/reveillon-du-nouvel-an-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:15096@ville-bondoufle.fr
+DTSTAMP:20261202T091616Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261207
+SUMMARY:Téléthon 2026
+LOCATION:Bondoufle\, France
+DESCRIPTION:Du 1er au 6 décembre 2026\, Bondoufle se mobilise avec enthous
+ iasme et solidarité pour soutenir le Téléthon ! Grâce à l’engagement
+  précieux de nos associations locales\, un programme riche et varié vous 
+ est proposé pour allier sport\, culture\, convivialité et bonne cause. Ve
+ nez nombreux partager ces moments de partage et contribuer à la recherche 
+ !\n			    	Le Programme des Animations\nMardi 1er décembre 2026\nCauserie 
+ scientifique et ludique proposée par l’association Bondoufle Santé\nHor
+ aires : 20h00\nLieu : Salle des Fêtes (Salle 2)\nTarif : Libre\n \nVendre
+ di 4 décembre 2026\nEntre buttes et jardins (randonnée nocturne pour les 
+ plus de 12 ans) proposée par la Gym Volontaire\nHoraires : À 17h45\nLieu 
+ : Espace Thierry Le Luron\nTarif : 5 € (Inscription obligatoire)\n \nPor
+ tes ouvertes Dancehall (À partir de 15 ans) proposée par le BAC Danse\nHo
+ raires : 19h15 / 20h45\nLieu : Gymnase CARO – Salle de danse\nTarif : Lib
+ re\n \nTournoi en salle (de 12 à 55 ans) proposé par le BAC Football\nHo
+ raires : 18h30 / 22h30\nLieu : Gymnase Barret – Salle 1\nTarif : 2 €\n
+  \nSamedi 5 décembre 2026\nOuverture de la salle de musculation (Tout pub
+ lic) proposée par le BAC Musculation\nHoraires : 9h00 / 20h00\nLieu : Sall
+ e de Musculation\nTarif : 3 €\n \nTournoi de Golf (Scramble à 2) propos
+ ée par le Golf de Valgrand\nFormat : 3 clubs + 1 putter sur 9 trous\nHorai
+ res : À partir de 10h00\nLieu : Golf de Valgrand\nTarif / Modalités : Pay
+ ant – Réservation directement auprès du Golf. L’intégralité des dro
+ its reversés au Téléthon.\n \nPortes ouvertes Yoga (Tout public) propos
+ ée par le BAC Danse\nHoraires : 11h30 / 13h00\nLieu : Gymnase CARO – Sal
+ le de danse\nTarif : Libre\n \nCircuit Téléthon 2026 – 19 km proposée
+  par le BAC Cyclotourisme et VTT\nHoraires : RDV 13h30 / Départ 14h00\nLie
+ u : Espace Thierry Le Luron\nTarif : 5 €\n \nAprès-midi jeux de Sociét
+ é (Tarot\, belote\, scrabble…) (Tout public) proposée par l’Associati
+ on Familiale. Vente de gâteaux et de boissons sur place.\nHoraires : 14h00
+  / 17h00\nLieu : Salle des Séniors\nTarif : 2 € / 3 €\n \nClasses de 
+ violoncelle et théâtre (Tout public) proposée par le Conservatoire Charl
+ es Gounod\nHoraires : 15h00 / 17h00\nLieu : Espace Thierry Le Luron\nTarif 
+ : Libre\n \nDimanche 6 décembre 2026\nOuverture de la salle de musculatio
+ n (Tout public) proposée par le BAC Musculation\nHoraires : 9h00 / 20h00\n
+ Lieu : Salle de Musculation\nTarif : 3 €\n \nLa Dame du Lac (randonnée 
+ accompagnée\, tout public) proposée par le Club Rando Découverte\nHorair
+ es : RDV 9h15 / Départ 9h30\nLieu : Espace Thierry Le Luron\nTarif : 3 €
+ \n \nConcert du groupe Macadam Blues Band (Tout public)\nHoraire : 15h\nL
+ ieu : Salle des fêtes\nTarif : Prix libre\nEnsemble\, faisons battre le c
+ œur de Bondoufle pour le Téléthon !
+URL:https://www.ville-bondoufle.fr/evenement/telethon-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:15091@ville-bondoufle.fr
+DTSTAMP:20261202T091616Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Complet – Sortie familiale Vaux-le-Vicomte
+LOCATION:Château de Vaux-le-Vicomte\, Maincy\, France
+DESCRIPTION:La ville de Bondoufle vous propose une sortie familiale à l’
+ événement “Le Grand Noël de Vaux-le-Vicomte” dimanche 13 décembre 2
+ 026. \nVente de billets en ligne
+URL:https://www.ville-bondoufle.fr/evenement/sortie-familiale-vaux-le-vicom
+ te/
+END:VEVENT
+BEGIN:VEVENT
+UID:15086@ville-bondoufle.fr
+DTSTAMP:20261202T091616Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20270603
+SUMMARY:Heure des bébés
+LOCATION:Médiathèque Joséphine Baker\, Rue Madeleine Perrinot\, Bondoufl
+ e\, France
+DESCRIPTION:Partagez un moment de douceur et d’éveil avec votre tout-pet
+ it ! La Médiathèque Joséphine Baker vous donne rendez-vous un mercredi p
+ ar mois pour son incontournable Heure des Bébés.\nAu programme de ces s
+ éances conçues spécialement pour les bambins : des comptines\, des histo
+ ires tendres (lues ou racontées)\, des jeux de doigts amusants et des chan
+ sons. C’est l’occasion idéale d’initier les plus jeunes au plaisir d
+ es mots\, des sons et des images !\nInformations pratiques :\nLieu : Médi
+ athèque Joséphine Baker\nPublic : De 0 à 3 ans\nHoraires : Deux créne
+ aux au choix\, de 10h à 10h30 ou de 10h45 à 11h15\nCalendrier des séance
+ s :\n9 décembre\n6 janvier\, 3 février\, 3 mars\n21 avril\, 12 mai\, 2 ju
+ in\nÉvénement sur inscription ! Pour garantir un moment agréable et int
+ ime\, les places sont limitées. Pensez à réserver le créneau de votre c
+ hoix en nous contactant au 01 74 57 50 01
+URL:https://www.ville-bondoufle.fr/evenement/heure-des-bebes/
+END:VEVENT
+BEGIN:VEVENT
+UID:15074@ville-bondoufle.fr
+DTSTAMP:20261202T091616Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20270513
+SUMMARY:Minecraft party
+LOCATION:1 Rue Madeleine Perrinot\, Bondoufle\, France
+DESCRIPTION:Vous êtes amateur de jeux vidéo ? La Médiathèque Joséphine
+  Baker vous donne rendez-vous pour ses après-midis “Minecraft Party” 
+ !\nVenez profiter d’une session de jeu d’une heure sur place\, sur PC p
+ ortable. Cette animation ludique est accessible à tous à partir de 8 ans.
+ \nInformations pratiques :\nHoraires : L’événement se déroule les mer
+ credis\, de 14h à 17h.\nDates à retenir : \n25 novembre\n13 janvier\n10 
+ mars\n12 mai\nInscription : N’oubliez pas que les inscriptions se font e
+ xclusivement sur place\, le jour même de l’événement.\nPour en savoir 
+ plus\, n’hésitez pas à consulter le site internet : mediatheques.grandp
+ arissud.fr.
+URL:https://www.ville-bondoufle.fr/evenement/minecraft-party/
+END:VEVENT
+BEGIN:VEVENT
+UID:15046@ville-bondoufle.fr
+DTSTAMP:20261202T091616Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20270610
+SUMMARY:Game party
+LOCATION:1 Rue Madeleine Perrinot\, Bondoufle\, France
+DESCRIPTION:Vous êtes amateur de jeux vidéo ? La Médiathèque Joséphine
+  Baker vous donne rendez-vous pour ses après-midis “Game Party” !\nVe
+ nez profiter d’une session de jeu d’une heure sur place\, avec la possi
+ bilité de choisir entre la console Nintendo Switch ou la PlayStation 5 (PS
+ 5). Cette animation ludique est accessible à tous à partir de 8 ans.\nInf
+ ormations pratiques :\nHoraires : L’événement se déroule les mercredi
+ s\, de 14h à 17h.\nDates à retenir : \n25 novembre\, \n16 décembre\, \n
+ 13 janvier\, \n3 février\, \n10 mars\, \n21 avril\, \n12 mai\, \n9 juin.\n
+ Inscription : N’oubliez pas que les inscriptions se font exclusivement s
+ ur place\, le jour même de l’événement.\nPour en savoir plus\, n’hé
+ sitez pas à consulter le site internet : mediatheques.grandparissud.fr.
+URL:https://www.ville-bondoufle.fr/evenement/game-party-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:14559@ville-bondoufle.fr
+DTSTAMP:20261202T091616Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:Collecte de textiles
+LOCATION:1 Rue des Trois Parts\, 91070 Bondoufle\, France
+DESCRIPTION:Vos vêtements sont trop petits\, abîmés et vous ne savez pas
+  quoi en faire ? En partenariat avec l’agglomération Grand Paris Sud et 
+ l’association Tisséco Solidaire\, la ville organise une collecte éphém
+ ère de textiles le mercredi 2 juin de 10h à 15h sur le parking de la Post
+ e. Fini les textiles qui se retrouvent dans les ordures ménagères !\nLes 
+ conditions de collecte \nDéposer les vêtements propres et secs.\nLes cha
+ ussures s’attachent par paire.\nTout doit être placé dans un sac bien f
+ ermé.\nLes textiles admis \nLes vêtements (pantalons\, chemises\, pull\,
+  t-shirt\, manteaux\, robes\, joggings\, etc.)\nLes sous-vêtements et acce
+ ssoires (chaussettes\, sous-vêtements\, gants\, écharpes\, bonnets\, mail
+ lots de bain\, etc.)\nLes chaussures (sports\, ville\, tongs\, sandales\, e
+ tc.)\nLe linge de maison (serviettes de table et de bain\, nappes\, gants d
+ e toilette\, torchons\, tabliers\, etc.)\nEt\, si vous ne pouvez pas y part
+ iciper ?\nD’autres dates seront programmées ultérieurement sur le terri
+ toire de l’agglomération Grand Paris Sud. Il existe aussi des points de
+  collecte textiles en France. Retrouvez le point de collecte le plus proche
+  de chez vous sur Refashion.
+URL:https://www.ville-bondoufle.fr/evenement/collecte-de-textiles-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:14557@ville-bondoufle.fr
+DTSTAMP:20261202T091616Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Collecte de textiles
+LOCATION:1 Rue des Trois Parts\, 91070 Bondoufle\, France
+DESCRIPTION:Vos vêtements sont trop petits\, abîmés et vous ne savez pas
+  quoi en faire ? En partenariat avec l’agglomération Grand Paris Sud et 
+ l’association Tisséco Solidaire\, la ville organise une collecte éphém
+ ère de textiles le mercredi 31 mars de 10h à 15h sur le parking de la Pos
+ te. Fini les textiles qui se retrouvent dans les ordures ménagères !\nLes
+  conditions de collecte \nDéposer les vêtements propres et secs.\nLes ch
+ aussures s’attachent par paire.\nTout doit être placé dans un sac bien 
+ fermé.\nLes textiles admis \nLes vêtements (pantalons\, chemises\, pull\
+ , t-shirt\, manteaux\, robes\, joggings\, etc.)\nLes sous-vêtements et acc
+ essoires (chaussettes\, sous-vêtements\, gants\, écharpes\, bonnets\, mai
+ llots de bain\, etc.)\nLes chaussures (sports\, ville\, tongs\, sandales\, 
+ etc.)\nLe linge de maison (serviettes de table et de bain\, nappes\, gants 
+ de toilette\, torchons\, tabliers\, etc.)\nEt\, si vous ne pouvez pas y par
+ ticiper ?\nD’autres dates seront programmées ultérieurement sur le terr
+ itoire de l’agglomération Grand Paris Sud. Il existe aussi des points d
+ e collecte textiles en France. Retrouvez le point de collecte le plus proch
+ e de chez vous sur Refashion.
+URL:https://www.ville-bondoufle.fr/evenement/collecte-de-textiles-10/
+END:VEVENT
+BEGIN:VEVENT
+UID:13792@ville-bondoufle.fr
+DTSTAMP:20261202T091616Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271104
+SUMMARY:Collecte de textiles
+LOCATION:1 Rue des Trois Parts\, 91070 Bondoufle\, France
+DESCRIPTION:Vos vêtements sont trop petits\, abîmés et vous ne savez pas
+  quoi en faire ? En partenariat avec l’agglomération Grand Paris Sud et 
+ l’association Tisséco Solidaire\, la ville organise une collecte éphém
+ ère de textiles le mercredi 3 novembre de 10h à 15h sur le parking de la 
+ Poste. Fini les textiles qui se retrouvent dans les ordures ménagères !\n
+ Les conditions de collecte \nDéposer les vêtements propres et secs.\nLes
+  chaussures s’attachent par paire.\nTout doit être placé dans un sac bi
+ en fermé.\nLes textiles admis \nLes vêtements (pantalons\, chemises\, pu
+ ll\, t-shirt\, manteaux\, robes\, joggings\, etc.)\nLes sous-vêtements et 
+ accessoires (chaussettes\, sous-vêtements\, gants\, écharpes\, bonnets\, 
+ maillots de bain\, etc.)\nLes chaussures (sports\, ville\, tongs\, sandales
+ \, etc.)\nLe linge de maison (serviettes de table et de bain\, nappes\, gan
+ ts de toilette\, torchons\, tabliers\, etc.)\nEt\, si vous ne pouvez pas y 
+ participer ?\nD’autres dates seront programmées ultérieurement sur le t
+ erritoire de l’agglomération Grand Paris Sud. Il existe aussi des point
+ s de collecte textiles en France. Retrouvez le point de collecte le plus pr
+ oche de chez vous sur Refashion.
+URL:https://www.ville-bondoufle.fr/evenement/collecte-de-textiles-9/
+END:VEVENT
+BEGIN:VEVENT
+UID:12501@ville-bondoufle.fr
+DTSTAMP:20261202T091616Z
+DTSTART;VALUE=DATE:20250131
+DTEND;VALUE=DATE:20250201
+SUMMARY:Voeux à la population
+LOCATION:Salles des Fêtes\, Rue de Villeroy\, Bondoufle\, France
+DESCRIPTION:
+URL:https://www.ville-bondoufle.fr/evenement/voeux-a-la-population-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:11866@ville-bondoufle.fr
+DTSTAMP:20261202T091616Z
+DTSTART;VALUE=DATE:20240729
+DTEND;VALUE=DATE:20240812
+SUMMARY:Club 2024
+LOCATION:Stade Robert Bobin\, Rue de Paris\, Bondoufle\, France
+DESCRIPTION:Lors des Jeux\, à partir de 29 juillet\, le stade Robert Bobin
+  accueillera le Club 2024.\nDans le cadre des Jeux Olympiques et Paralympiq
+ ues 2024\, le Département de l’Essonne\, la Communauté d’agglomérati
+ on Grand Paris Sud et la ville d’Évry-Courcouronnes souhaitent créer un
+ e zone de célébration au stade départemental Robert Bobin à Bondoufle a
+ fin de faire vivre les Jeux au grand public. Le projet s’inscrit dans une
+  démarche de célébration des Jeux Olympiques avec pour ambition d’inci
+ ter à la pratique du sport grâce à des initiations et des démonstration
+ s et de proposer une programmation culturelle. Ce site de célébration dif
+ fusera certaines épreuves des Jeux en direct et sera ouvert au public de 1
+ 3h à 19h du 29 juillet au 2 août et du 5 au 11 août.\nÀ noter : afin de
+  célébrer les Jeux paralympiques\, des retransmissions et animations sero
+ nt organisées du 28 août au 8 septembre\, à Grigny et à l’Île de loi
+ sirs d’Étampes.
+URL:https://www.ville-bondoufle.fr/evenement/club-2024/
+END:VEVENT
+BEGIN:VEVENT
+UID:11039@ville-bondoufle.fr
+DTSTAMP:20261202T091616Z
+DTSTART;VALUE=DATE:20231216
+DTEND;VALUE=DATE:20231217
+SUMMARY:Le chalet de Noël
+LOCATION:Mairie de Bondoufle\, Rue Charles de Gaulle\, Bondoufle\, France
+DESCRIPTION:Samedi 16 décembre\, le père Noël sera de passage à Bondouf
+ le ! De 10h à 12h\, il prendra place dans le chalet de Noël installé sur
+  le parvis de la mairie.\nÀ cette occasion\, viens te prendre en photo ave
+ c le père noël* et participe à la boîte aux lettres magique ** : Tente
+  de gagner un cadeau bonus pour Noël !\n* Gratuit\, photos à prendre de m
+ anière autonome \;\n** Boîte aux lettres ouverte aux enfants Bondouflois 
+ de moins de 12 ans. Pour participer\, dépôt d’une enveloppe dans la boi
+ te aux lettres située à côté du chalet le samedi 16 décembre entre 10h
+  et 12h avec : les coordonnées de l’enfant et le cadeau souhaité d’u
+ ne valeur de 40 € maximum. Un gagnant sera sélectionné par tirage au so
+ rt\, le cadeau sera remis avant Noël.
+URL:https://www.ville-bondoufle.fr/evenement/le-chalet-de-noel/
+END:VEVENT
+END:VCALENDAR

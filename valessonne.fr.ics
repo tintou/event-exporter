@@ -1,0 +1,603 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//event-exporter//valessonne//FR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Agenda Val d'Essonne
+BEGIN:VEVENT
+UID:11540@valessonne.fr
+DTSTAMP:20261112T095626Z
+DTSTART:20261106T180000Z
+DTEND:20261219T193000Z
+SUMMARY:Programme novembre et décembre au P'tit Cerny
+LOCATION:1 rue de l'Egalité 91590 Cerny
+DESCRIPTION:Tout le programme de novembre et décembre en un clin d’œil.
+URL:https://valessonne.fr/agenda/programme-novembre-et-decembre
+END:VEVENT
+BEGIN:VEVENT
+UID:11437@valessonne.fr
+DTSTAMP:20261013T082547Z
+DTSTART:20261117T083000Z
+DTEND:20261215T163000Z
+SUMMARY:Créer et administrer son site internet (TPE - PME) avec Wordpress
+LOCATION:Parvis des communautés 91610 Ballancourt-sur-Essonne
+DESCRIPTION:(Formation de 4 jours animée par la Chambre des Métiers Ile-d
+ e-France – de 9h30 à 17h30 les 17/11\, 24/11\, 01/12 et 15/12)\nObjectif
+ s de la formation :\nCette formation vous permettra de découvrir et de ma
+ îtriser les fonctionnalités essentielles de WordPress afin de créer et d
+ ’administrer facilement un site Internet à l’aide d’un système de g
+ estion de contenu (CMS).\nVous apprendrez à utiliser WordPress et serez ac
+ compagné pour concevoir et personnaliser votre propre site internet.\nCett
+ e formation se déroule sur 4 jours non consécutifs ( 17 novembre\, 24 nov
+ embre\, 1er décembre\, 15 décembre) pour vous permettre d’intégrer pro
+ gressivement les étapes de la réalisation d’un site internet. Vérifiez
+  bien vos disponibilités pour y participer.\n \nLe programme en détails
+  : \n      Préparation et lancement du site \nDéfinir son besoin et
+  le cahier des charges du site Internet\, Contenu/Charte graphique/Objectif
+ s\nChoisir un hébergeur en fonction de ses besoins\nConnaitre les mentions
+  légales obligatoires à faire apparaître sur son site internet et les CG
+ U (RGPD\, etc.)\nConception et Création du Contenu \nCréer un menu de na
+ vigation principal et organiser les pages Web en fonction de sa stratégie 
+ de communication\nCréer une page avec du contenu (texte/image/vidéos…)\
+ nCréer les liens et boutons de navigation entre les pages\nChoisir l’erg
+ onomie du site à partir de modèles et des outils proposés par WordPress 
+ (couleurs\, formes\, graphisme de base).\nOptimisation et Maintenance \nIn
+ crémenter son site en fonction des critères du référencement naturel d
+ ’internet (optimisation pour les moteurs de recherches).\nRédiger du con
+ tenu en rapport avec l’activité\nIdentifier et incrémenter des mots cl
+ és pertinents en fonction de son activité et de son marché\, ajouter des
+  liens avec ses réseaux sociaux(référencement naturel)\nRendre son site 
+ Internet accessible sur tout type de support(smartphone\, tablette…)\nMet
+ tre à jour son site Internet et WordPress.\nSauvegarder son site Internet\
+ nPré-requis demandés :\nPour mener à bien ce projet\, une utilisation c
+ ourante d’Internet et de l’ordinateur est nécessaire.\nLa conception d
+ u site repose également sur une réflexion préalable portant sur son iden
+ tité visuelle\, sa structure et sa présentation\, à savoir : \nLogo\nCo
+ uleurs\nTypographie\nPhotographies\nRubriques\nOrganisation des pages\nEnfi
+ n\, une analyse des sites concurrents est souhaitable pour permettre aux pa
+ rticipants d’identifier les pratiques commerciales et marketing de son se
+ cteur et de positionner son propre projet de manière cohérente et pertine
+ nte.\nInscription obligatoire en cliquant ici.\nInscription : https://www.e
+ space-citoyens.net/valessonne/espace-citoyens/Demande/NouvelleDemande/MET_D
+ EV_E/D_FORM_ENT#
+URL:https://valessonne.fr/agenda/creer-et-administrer-son-site-internet-tpe
+ -pme-avec-wordpress-1
+END:VEVENT
+BEGIN:VEVENT
+UID:11599@valessonne.fr
+DTSTAMP:20261124T093054Z
+DTSTART:20261128T080000Z
+DTEND:20261219T170000Z
+SUMMARY:Concours de vitrines de Noël des commerçants Fertois
+LOCATION:91590 La Ferté-Alais
+DESCRIPTION:Concours de vitrines de Noël à La Ferté-Alais\nÀ l’approc
+ he des fêtes de fin d’année\, la Ville de La Ferté-Alais organise un c
+ oncours de vitrines de Noël mettant à l’honneur les commerçants de la 
+ commune.\nDu 28 novembre au 19 décembre 2026\, les habitants sont invités
+  à voter en ligne pour leur vitrine préférée sur la page Facebook de la
+  mairie : mairielafertéalaïs.\nUne occasion de découvrir les décoration
+ s des commerces locaux et de participer à l’animation de la ville pendan
+ t les fêtes de fin d’année.
+URL:https://valessonne.fr/agenda/concours-de-vitrines-de-noel-des-commercan
+ ts-fertois
+END:VEVENT
+BEGIN:VEVENT
+UID:11615@valessonne.fr
+DTSTAMP:20261127T081818Z
+DTSTART:20261201T130000Z
+DTEND:20261230T170000Z
+SUMMARY:Exposition du mois de décembre a Cerny : Philippe Guillot
+LOCATION:1 rue de l'Egalité 91590 Cerny
+DESCRIPTION:Depuis toujours je fais du dessin et de l'aquarelle mais depuis
+  10 ans\, je pratique aussi la sculpture. C'est pour cela que l'idée m'est
+  venue d'exposer des bas reliefs\, un travail qui allie ces deux techniques
+ .\nVernissage le vendredi 04/12 à 19h.
+URL:https://valessonne.fr/agenda/exposition-du-mois-de-decembre-philippe-gu
+ illot
+END:VEVENT
+BEGIN:VEVENT
+UID:11662@valessonne.fr
+DTSTAMP:20261204T142313Z
+DTSTART:20261208T140000Z
+DTEND:20270109T110000Z
+SUMMARY:Concours du sapin le plus créatif
+LOCATION:parvis des communautés 91610 Ballancourt-sur-Essonne
+DESCRIPTION:Votre créativité et votre imagination ont besoin de s’expri
+ mer ? \nParticipez au Concours du sapin le plus créatif qui revient cette
+  année pour sa 3ème édition ! \n2 catégories : collective et individue
+ lle. \nDépôt des sapins entre le 8 et le 16 décembre inclus aux heures 
+ d’ouverture du public. \nRésultats du concours le samedi 9 janvier 2027
+  à 11h. \nLe règlement complet du concours est lisible sur le site de la
+  médiathèque ou disponible en version papier à l’accueil de la médiat
+ hèque ou de la mairie.\nImaginer puis construire un sapin qui soit le plus
+  créatif possible avec des matériaux de récupération (carton\, papier\,
+  branchages\, objets…)\nDimensions : Votre sapin ne doit pas dépasser 2m
+  de hauteur et 1m de largeur (pas de taille minimum)
+URL:https://valessonne.fr/agenda/concours-du-sapin-le-plus-creatif
+END:VEVENT
+BEGIN:VEVENT
+UID:11602@valessonne.fr
+DTSTAMP:20261124T093420Z
+DTSTART:20261209T150000Z
+SUMMARY:Contes de Noël
+LOCATION:1 rue Brunel 91590 La Ferté-Alais
+DESCRIPTION:Contes de Noël à La Ferté-Alais\nLa Ville de La Ferté-Alais
+  propose un après-midi consacré aux contes de Noël\, le mercredi 9 déce
+ mbre 2026 à 16h.\nProposée par Le Figuier Bavard\, cette animation invite
+  les enfants à partir de 6 ans à plonger dans l’univers des histoires d
+ e Noël et de ses traditions.\nDate : mercredi 9 décembre 2026 à 16h\nLie
+ u : Salle Sophie-Marie Brunel\, 1 rue Brunel\, La Ferté-Alais\nPublic : à
+  partir de 6 ans\nEntrée libre.
+URL:https://valessonne.fr/agenda/contes-de-noel-1
+END:VEVENT
+BEGIN:VEVENT
+UID:11639@valessonne.fr
+DTSTAMP:20261202T140042Z
+DTSTART:20261211T080000Z
+DTEND:20270203T080000Z
+SUMMARY:Exposition « Récits singuliers» de Charlotte Melen : une plongé
+ e dans l’imaginaire à Ballancourt
+LOCATION:Mairie de Ballancourt-sur-Essonne 91610 Ballancourt-sur-Essonne
+DESCRIPTION:La Mairie de Ballancourt-sur-Essonne a le plaisir d'accueillir 
+ l'exposition de Charlotte Melen\, visible du 11 décembre 2026 au 03 févri
+ er 2027.\nGuidée par les récits et les images qui la traversent au quotid
+ ien\, Charlotte Melen déploie une œuvre foisonnante où se côtoient dieu
+ x\, corps et créatures fantastiques. Utilisant principalement l'acrylique 
+ en superpositions minutieuses soulignées au stylo Rotring\, elle invite à
+  accueillir la part de mystère de notre monde intérieur. \nInfos pratiqu
+ es :\nDates : Du 11 décembre 2026 au 3 février 2027 \nLieu : Mairie de 
+ Ballancourt-sur-Essonne (aux horaires d'ouverture) \nVernissage : Vendredi
+  11 décembre 2026 à 19 h à la salle du Conseil municipal \nTarif : Entr
+ ée libre et gratuite
+URL:https://valessonne.fr/agenda/exposition-recits-singuliers-de-charlotte-
+ melen-une-plongee-dans-limaginaire-a-ballancourt
+END:VEVENT
+BEGIN:VEVENT
+UID:10091@valessonne.fr
+DTSTAMP:20260121T104538Z
+DTSTART:20261211T130000Z
+DTEND:20261211T143000Z
+SUMMARY:Café des aidants : "Partage d'un moment convivial" à Cerny
+LOCATION:1 rue de l'égalité 91590 Cerny
+DESCRIPTION:Vous accompagnez un proche malade\, en situation de handicap ou
+  dépendant du fait de l'âge ?\nEn partenariat avec le CLIC\, des ateliers
+  sont proposés toute l'année à destination des aidants du territoire du 
+ Val d'Essonne.\nAutour d'un café\, venez échanger votre expérience avec 
+ d'autres aidants le vendredi 11 décembre 2026 sur le thème “Partage d'u
+ n moment convivial”\nRenseignements et inscriptions : Stephen PETIT - 01 
+ 64 90 61 84 ou s.petit@clic-orgessonne.fr
+URL:https://valessonne.fr/agenda/cafe-des-aidants-partage-dun-moment-conviv
+ ial-a-cerny
+END:VEVENT
+BEGIN:VEVENT
+UID:11551@valessonne.fr
+DTSTAMP:20261113T130635Z
+DTSTART:20261212T080000Z
+DTEND:20261213T170000Z
+SUMMARY:Marché de Noël 2026 à Ballancourt
+LOCATION:Espace Daniel Salvi 91610 Ballancourt-sur-Essonne
+DESCRIPTION:Le traditionnel Marché de Noël de Ballancourt s'installe à l
+ 'Espace Daniel Salvi les samedi 12 et dimanche 13 décembre 2026. \nOrgani
+ sé en collaboration avec le Comité des fêtes\, cet événement met à l'
+ honneur l'artisanat et le terroir à travers un marché intérieur et des c
+ halets féeriques. Sur place\, nous vous proposons de retrouver un large ch
+ oix d'artisans créateurs ainsi que des produits locaux de qualité pour g
+ âter vos proches et garnir vos tables de fêtes. \nInformations pratiques
+  :\nDates : Samedi 12 et dimanche 13 décembre 2026 \nHoraires :Samedi : d
+ e 10h00 à 19h30 \nDimanche : de 10h00 à 18h00 \nLieu : Espace Daniel Sa
+ lvi\, Ballancourt-sur-Essonne \nEntrée libre. Venez nombreux !
+URL:https://valessonne.fr/agenda/marche-de-noel-2026-a-ballancourt
+END:VEVENT
+BEGIN:VEVENT
+UID:11658@valessonne.fr
+DTSTAMP:20261204T141522Z
+DTSTART:20261212T080000Z
+SUMMARY:EVEIL CREA'SENS - Saveurs de Noël
+LOCATION:91770 Saint-Vrain
+DESCRIPTION:Explorations sensorielles pour les petits avec un EVEIL CREA'SE
+ NS aux saveurs de Noël !\nA l’approche de Noël\, tous nos sens sont en 
+ éveil !\nVous souvenez-vous du gout spécial du chocolat chaud de Noël\, 
+ dégusté en famille après une balade au marché de Noël\, du moelleux du
+  pain d’épices que confectionnait votre grand-mère\, des petits balloti
+ ns de truffes en chocolat que grand papa offrait à chacune de vos visites\
+ , et des rires des après-midi en famille à préparer des petits présents
+  de Noël pour nos personnes aimées !?\nC’est tout ce que nous retrouver
+ ons dans mes ateliers EVEIL CREA'SENS du Noël !\nUn partage en duo parent-
+ enfant\, un moment de complicité autour de plusieurs activités sensoriell
+ es de Noël pour se créer de jolis souvenirs avec son enfant !\nAu program
+ me décorations et pâtisseries de Noël avec bacs sensoriels à l’honneu
+ r pour petits et grands\, sans oublier la sapin et le village de Noël.\n--
+ > Choisis ton créneau à la réservation en fonction de l'âge de ton enfa
+ nt :\nà 9h pour les 15 mois à 3 ans\nà 11h pour les 4 à 8 ans !\nA NOTE
+ R:\nL’atelier suivant du 9 JANVIER 2027 sera un atelier FLUO CREA’KIDS 
+ (peinture fluo dans le noir) sur le thème de MOOVE\, DANSE & GLOW !\nA SAV
+ OIR:\nRESERVATION A LA CARTE ou PAR ABONNEMENT pour les 2 types d’activit
+ és :\n-ateliers peinture dans le noir FLUO CREA'KIDS et\n-ateliers éveil 
+ sensoriel CREA'SENS\nPour plus d'infos Me contacter au 06 10 51 28 81\nEt p
+ our s'INSCRIRE à l'atelier EVEIL CREA’SENS du samedi 12 Décembre\, cliq
+ ue sur le BOUTON ci-dessous :\nInscription : https://forms.gle/41grLgbdqkn2
+ vHKJ8
+URL:https://valessonne.fr/agenda/eveil-creasens-saveurs-de-noel
+END:VEVENT
+BEGIN:VEVENT
+UID:11467@valessonne.fr
+DTSTAMP:20261030T112806Z
+DTSTART:20261212T090000Z
+DTEND:20261213T170000Z
+SUMMARY:MARCHÉ DE NOËL
+LOCATION:RD 191 91590 CERNY
+DESCRIPTION:Marché de Noël de Cerny\nLe marché de Noël de Cerny revient
+  les 12 et 13 décembre 2026 au gymnase Jean Ségalar. Deux journées pour 
+ profiter de l’ambiance des fêtes et découvrir les nouvelles animations 
+ proposées pour cette édition.\nLe Père Noël sera également présent po
+ ur rencontrer petits et grands.\nSamedi 12 et dimanche 13 décembre 2026\, 
+ de 10h à 18h\nLieu : Gymnase Jean Ségalar\, Cerny\nUne buvette et un espa
+ ce de restauration seront proposés sur place.\nVenez profiter de ce rendez
+ -vous festif en famille ou entre amis !\nMarché de Noël samedi 12 & diman
+ che 13 décembre de 10 h  à 18 h  au complexe sportif Jean - Ségalard\n
+ Feu d'artifice de Noël parc de la mairie le samedi 12 décembre à 19 h 
+URL:https://valessonne.fr/agenda/marche-de-noel-21
+END:VEVENT
+BEGIN:VEVENT
+UID:11586@valessonne.fr
+DTSTAMP:20261124T082644Z
+DTSTART:20261212T090000Z
+DTEND:20261213T170000Z
+SUMMARY:Noel en Lumières 2026
+LOCATION:8 RD 105  91590 GUIGNEVILLE SUR ESSONNE
+DESCRIPTION:L’Arc-en-ciel de Noël à Guigneville-sur-Essonne\nLa commune
+  de Guigneville-sur-Essonne organise la 11e édition de son marché de Noë
+ l\, intitulée « L’Arc-en-ciel de Noël »\, les samedi 12 et dimanche 1
+ 3 décembre 2026.\nRendez-vous à la salle des fêtes de Guigneville-sur-Es
+ sonne pour profiter de deux journées placées sous le signe de la magie de
+  Noël.\nDates et horaires :\nSamedi 12 décembre 2026 : de 10h à 12h et d
+ e 14h à 18h\nDimanche 13 décembre 2026 : de 10h à 12h et de 14h à 18h\n
+ Lieu : Salle des fêtes de Guigneville-sur-Essonne.\nVenez partager un mome
+ nt convivial et profiter de l’ambiance des fêtes de fin d’année à l
+ ’occasion de cette nouvelle édition.
+URL:https://valessonne.fr/agenda/noel-en-lumieres-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:11657@valessonne.fr
+DTSTAMP:20261204T093758Z
+DTSTART:20261212T123000Z
+DTEND:20261212T163000Z
+SUMMARY:Répare café à Ballancourt le 12 Décembre
+LOCATION:2 rue de la Mairie (salle MNG) 91610 Ballancourt-sur-Essonne
+DESCRIPTION:Un appareil en panne\, un vêtement abimé\, de la couture ? \
+ nVenez nous voir des bénévoles vous aident\, dans la bonne humeur \nDans
+  la limite de nos possibilités : électroportatif ménager\, de bricolage\
+ , de jardin et divers (électrique et thermique)\, vêtements. (Exclus: gro
+ s électroménager\, informatique\, grosse mécanique\, intervention hors d
+ es ateliers…). \nAdhésion 10€ pour l'année\nLieu des ateliers : sall
+ e MNG à Ballancourt\nContact : 06 70 67 65 88 ou repartage@mailo.com\nInsc
+ ription : https://repartage.sitew.fr/
+URL:https://valessonne.fr/agenda/atelier-collaboratif-de-reparation-13
+END:VEVENT
+BEGIN:VEVENT
+UID:11651@valessonne.fr
+DTSTAMP:20261204T082928Z
+DTSTART:20261212T143000Z
+DTEND:20261213T143000Z
+SUMMARY:CINÉTOILE CÉLÈBRE NOËL AVEC ERNEST ET CÉLESTINE !
+LOCATION:Espace Daniel Salvi - 2\, rue des Colombes - ZAC de l'Aunaie 91610
+  BALLANCOURT SUR ESSONNE Ballancourt-sur-Essonne
+DESCRIPTION:À l'occasion du marché de Noël\, le cinéma CinéToile de Ba
+ llancourt-sur-Essonne invite petits et grands à partager un moment magique
+  autour du film « Le Noël d’Ernest et Célestine »\, les samedi 12 et 
+ dimanche 13 décembre.\nPour l’occasion\, plusieurs séances spéciales s
+ ont organisées :\nSamedi 12 décembre à 15h30 : un goûter offert après 
+ la séance par le distributeur Little KMBO\, un grand coloriage participati
+ f et des stickers du film pour tous les enfants.\nDimanche 13 décembre à 
+ 10h30 et 15h30 : place à la créativité avec des ateliers de Noël ! Les 
+ enfants pourront décorer leur lettre au Père Noël et personnaliser un jo
+ li pochon rempli de chocolats.\nUn rendez-vous festif et convivial pour plo
+ nger en famille dans la magie de Noël et partager de beaux moments de cin
+ éma !\nTarif unique : 5 €\nRendez-vous à l’Espace Daniel Salvi\, 2 ru
+ e des Colombes\, 91610 Ballancourt-sur-Essonne.\n 
+URL:https://valessonne.fr/agenda/cinetoile-celebre-noel-avec-ernest-et-cele
+ stine
+END:VEVENT
+BEGIN:VEVENT
+UID:11580@valessonne.fr
+DTSTAMP:20261123T131030Z
+DTSTART:20261212T193000Z
+SUMMARY:Concert de Noël à Ballancourt !
+LOCATION:Eglise Saint-Martin 91610 Ballancourt-sur-Essonne
+DESCRIPTION:Concert de Noël en chœurs à Ballancourt-sur-Essonne\nLe Cons
+ ervatoire du Val d’Essonne\, en partenariat avec la mairie de Ballancourt
+ -sur-Essonne\, vous invite à un concert de Noël le samedi 12 décembre 20
+ 26.\nPour cette occasion\, l’ensemble vocal féminin Holoèdre et le chœ
+ ur gospel du Conservatoire se réuniront pour proposer un concert placé so
+ us le signe du chant et des fêtes de fin d’année.\nSamedi 12 décembre 
+ 2026 à 20h30\nLieu : Église Saint-Martin\, Ballancourt-sur-Essonne\nEntr
+ ée libre.\nRenseignements auprès du Conservatoire du Val d’Essonne :\n0
+ 1 64 93 28 74 – conservatoire@ccvalessonne.com
+URL:https://valessonne.fr/agenda/concert-de-noel-a-ballancourt
+END:VEVENT
+BEGIN:VEVENT
+UID:11643@valessonne.fr
+DTSTAMP:20261202T143042Z
+DTSTART:20261212T193000Z
+SUMMARY:Concert : Noël en Choeurs
+LOCATION:Eglise Saint-Martin 91610 Ballancourt-sur-Essonne
+DESCRIPTION:Un concert de Noël en chœurs à Ballancourt-sur-Essonne ! \n
+ À l’approche des fêtes de fin d’année\, le Conservatoire du Val d’
+ Essonne\, en partenariat avec la mairie de Ballancourt-sur-Essonne\, vous d
+ onne rendez-vous pour un concert de Noël.\nL’ensemble vocal féminin Hol
+ oèdre et le chœur gospel du Conservatoire uniront leurs voix pour une soi
+ rée musicale à l’église Saint-Martin.\nSamedi 12 décembre 2026 à 20h
+ 30\nÉglise Saint-Martin\, Ballancourt-sur-Essonne\nEntrée libre et ouvert
+ e à tous.\nVenez nombreux partager ce moment musical et festif !
+URL:https://valessonne.fr/agenda/concert-noel-en-choeurs
+END:VEVENT
+BEGIN:VEVENT
+UID:11663@valessonne.fr
+DTSTAMP:20261204T142621Z
+DTSTART:20261212T193000Z
+SUMMARY:Concert de Jazz à Vert-le-Grand
+LOCATION:Auberge du pavillon 91810 Vert-le-Grand
+DESCRIPTION:Le samedi 12 décembre 2026 à partir de 20h30 à l’auberge d
+ u pavillon (place de la mairie à Vert le Grand)\, cinq musiciens expérime
+ ntés joueront des morceaux emblématiques du répertoire « Blue note » e
+ t Latin jazz (Jazz messengers\, Horace Silver\, Herbie Hancock\, Sam Jones\
+ , Cannonball Adderley\, Paquito D’Rivera…)\nMichel Costandi (contrebass
+ e) -Alain Labib (saxophone) -Stéphane Martinez (Batterie) -Jean-Claude Sou
+ berbielle (guitare) -Jean-Pierre Yvan (guitare) \nDeux sets d’environ un
+ e heure chacun et possibilité de jam session en fin de soirée pour les mu
+ siciens intéressés pratiquant ce style de jazz.\n \nConcert gratuit\, am
+ biance décontractée et une buvette sur place vous attendes ! Nombreuses p
+ ossibilités de parking. Venez nombreux
+URL:https://valessonne.fr/agenda/concert-jazz
+END:VEVENT
+BEGIN:VEVENT
+UID:11625@valessonne.fr
+DTSTAMP:20261201T085142Z
+DTSTART:20261213T080000Z
+DTEND:20261213T120000Z
+SUMMARY:Marché Thématique de Noël
+LOCATION:Place de la Mairie 91540 Mennecy
+DESCRIPTION:Village de Noël à Mennecy\nLa Ville de Mennecy organise son V
+ illage de Noël le dimanche 13 décembre 2026\, sur la place de la Mairie\,
+  en centre-ville.\nAu programme : un marché thématique avec de nombreux s
+ tands pour découvrir des produits\, profiter des animations et préparer l
+ es fêtes de fin d’année dans une ambiance conviviale.\nDimanche 13 déc
+ embre 2026\, de 9h à 15h\nLieu : Place de la Mairie\, centre-ville de Menn
+ ecy.\nVenez nombreux profiter de ce rendez-vous festif à l’approche de N
+ oël !
+URL:https://valessonne.fr/agenda/marche-thematique-de-noel
+END:VEVENT
+BEGIN:VEVENT
+UID:11642@valessonne.fr
+DTSTAMP:20261202T143030Z
+DTSTART:20261213T103000Z
+DTEND:20261213T170000Z
+SUMMARY:Brunch de Noel
+LOCATION:1 rue de l'Egalité 91590 Cerny
+DESCRIPTION:Brunch de Noël et scène ouverte à Cerny\nLe P'tit Cerny orga
+ nise un brunch de Noël le dimanche 13 décembre 2026. Au menu : une assiet
+ te garnie salée et sucrée\, accompagnée d’un jus d’orange et d’une
+  boisson chaude (café\, tisane ou thé).\nLa journée se poursuivra avec u
+ ne scène ouverte\, de 15h à 18h. Musiciens et chanteurs sont invités à 
+ venir partager leur talent dans une ambiance conviviale.\nDimanche 13 déce
+ mbre 2026\nBrunch de Noël : de 11h30 à 14h30\nScène ouverte : de 15h à 
+ 18h\nLieu : Le P'tit Cerny\, 1 rue de l'Égalité\, 91590 Cerny.\nTarif du 
+ brunch : 12 € par personne.\nInscription obligatoire avant le 11 décembr
+ e à 12h\, dans la limite des places disponibles\, par mail à : boileau.od
+ ile@free.fr.\nTous les musiciens et chanteurs sont les bienvenus pour la sc
+ ène ouverte !\nBrunch sur inscription: boileau.odile@free.fr\nDate  limit
+ e d'inscription: 11 décembre à 12h.
+URL:https://valessonne.fr/agenda/brunch-de-noel
+END:VEVENT
+BEGIN:VEVENT
+UID:10778@valessonne.fr
+DTSTAMP:20260527T085030Z
+DTSTART:20261215T180000Z
+DTEND:20261215T200000Z
+SUMMARY:Conseil Communautaire - 15 décembre 2026
+LOCATION:Parvis des Communautés BP 29 91610 Ballancourt-sur-Essonne
+DESCRIPTION:Le Conseil vote le budget et décide par ses délibérations de
+ s politiques et actions conduites par la Communauté de communes. Il fixe d
+ es orientations en matière d’aménagement\, d’habitat\, de services et
+  d’équipements publics. Ses séances sont publiques\, dans le respect de
+ s mesures sanitaires en vigueur.\nRetrouvez l'ordre du jour et le compte re
+ ndu de chaque Conseil dans l'onglet Publications
+URL:https://valessonne.fr/agenda/conseil-communautaire-15-decembre-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:11590@valessonne.fr
+DTSTAMP:20261124T083318Z
+DTSTART:20261216T090000Z
+DTEND:20261231T160000Z
+SUMMARY:Exposition Cérémonies\, Fêtes et Traditions de l'association Le 
+ musée à travers champs
+LOCATION:Parvis des communautés 91610 Ballancourt-sur-Essonne
+DESCRIPTION:Naître\, grandir\, devenir adulte\, se marier\, mourir… Depu
+ is toujours\, les sociétés accompagnent les grandes étapes de la vie par
+  des rituels et des cérémonies.\nMasques\, costumes\, bijoux\, objets sac
+ rés\, accessoires de cérémonie ou objets funéraires deviennent alors le
+ s témoins de ces transformations.\n« Cérémonies\, Fêtes et Traditions 
+ » présentée par l'association Le musée à travers champs propose un voy
+ age à travers les cultures pour comprendre comment les hommes ont toujours
+  cherché à donner du sens aux grands moments de l’existence.\nAccessibl
+ e aux heures d'ouverture du public.
+URL:https://valessonne.fr/agenda/exposition-ceremonies-fetes-et-traditions-
+ de-lassociation-le-musee-a-travers-champs
+END:VEVENT
+BEGIN:VEVENT
+UID:10275@valessonne.fr
+DTSTAMP:20260219T110424Z
+DTSTART:20261217T130000Z
+DTEND:20261217T150000Z
+SUMMARY:Entraide numérique à La Ferté-Alais
+LOCATION:Allée Jean Moulin 91590 La Ferté-Alais
+DESCRIPTION:Chacun à son niveau peut aider ou être aidé !\nVous souhaite
+ z un accompagnement à l'utilisation du numérique et apporter de l'aide à
+  hauteur de vos compétences ?\nUne fois par mois\, ce moment convivial off
+ re aux habitants du Val d'Essonne\, l'opportunité d'utiliser et d'apprendr
+ e le numérique à leur rythme\, dans une dynamique d'entraide et de partag
+ e\, en présence du conseiller numérique de l'Espace France Services du Va
+ l d'Essonne. \nVous souhaitez vous inscrire à cette session ? Contactez l
+ 'Espace France Services du Val d'Essonne au 01 64 93 76 61 / efs@ccvalesson
+ ne.com \nVous souhaitez vous inscrire à cette session ? Contactez l'Espac
+ e France Services du Val d'Essonne au 01 64 93 76 61 / efs@ccvalessonne.com
+  
+URL:https://valessonne.fr/agenda/entraide-numerique-a-la-ferte-alais-8
+END:VEVENT
+BEGIN:VEVENT
+UID:11102@valessonne.fr
+DTSTAMP:20260811T093936Z
+DTSTART:20261217T130000Z
+DTEND:20261217T160000Z
+SUMMARY:Entraide numérique
+LOCATION:Allée Jean Moulin 91590 La Ferté-Alais
+DESCRIPTION:Participez aux ateliers numériques pour apprendre et progresse
+ r à votre rythme grâce à l’entraide et à l’accompagnement d’un co
+ nseiller France Services.
+URL:https://valessonne.fr/agenda/entraide-numerique-3
+END:VEVENT
+BEGIN:VEVENT
+UID:11092@valessonne.fr
+DTSTAMP:20260811T092626Z
+DTSTART:20261218T083000Z
+DTEND:20261218T093000Z
+SUMMARY:Vendredi des tout-petits
+LOCATION:Allée Jean Moulin 91590 La Ferté-Alais
+DESCRIPTION:Les bibliothécaires accueillent les tout-petits\, accompagnés
+  d’un adulte ou d’une assistante maternelle pour un temps partagé d’
+ histoires\, de comptines et de jeux de doigts…
+URL:https://valessonne.fr/agenda/vendredi-des-tout-petits-9
+END:VEVENT
+BEGIN:VEVENT
+UID:11652@valessonne.fr
+DTSTAMP:20261204T083011Z
+DTSTART:20261218T190000Z
+DTEND:20261218T213000Z
+SUMMARY:UNE SOIRÉE DE NOËL PAS COMME LES AUTRES AU CINÉTOILE !
+LOCATION:Espace Daniel Salvi - 2\, rue des Colombes - ZAC de l'Aunaie 91610
+  BALLANCOURT SUR ESSONNE Ballancourt-sur-Essonne
+DESCRIPTION:Pour célébrer les fêtes de fin d’année avec humour et bon
+ ne humeur\, le cinéma CinéToile de Ballancourt-sur-Essonne vous propose u
+ ne soirée spéciale autour de la comédie culte « Le Père Noël est une 
+ ordure »\, le vendredi 18 décembre à 20h.\nRetrouvez les personnages hau
+ ts en couleur du célèbre Splendid pour une soirée placée sous le signe 
+ du rire et de la nostalgie !\nAu programme : quiz spécial Noël avec des c
+ adeaux à gagner et une soirée encore plus amusante grâce au déguisement
+  conseillé ! Alors\, sortez vos plus beaux costumes et venez incarner Fél
+ ix\, Zézette\, Thérèse\, Pierre ou Monsieur Preskovitch !\nUne soirée c
+ onviviale et décalée à partager entre amis ou en famille.\nTarif unique 
+ : 5 €\nRendez-vous à l’Espace Daniel Salvi\, 2 rue des Colombes\, 9161
+ 0 Ballancourt-sur-Essonne.
+URL:https://valessonne.fr/agenda/une-soiree-de-noel-pas-comme-les-autres-au
+ -cinetoile
+END:VEVENT
+BEGIN:VEVENT
+UID:11598@valessonne.fr
+DTSTAMP:20261124T092831Z
+DTSTART:20261219T193000Z
+DTEND:20261219T223000Z
+SUMMARY:CONCERT DE NOEL - TRIO ITINERANCES
+LOCATION:Place de l'église 91590 D'HUISON-LONGUEVILLE
+DESCRIPTION:CONCERT DE NOEL - TRIO ITINERANCES\nViolon - Séverine PETIT - 
+ Flûte - Laurent LEBON - Piano - Karine PREVOTAT\nSamedi 19 décembre 2026 
+ à 20h30 à l'église de D'Huison-Longueville\nEntrée libre
+URL:https://valessonne.fr/agenda/concert-de-noel-trio-itinerances
+END:VEVENT
+BEGIN:VEVENT
+UID:11301@valessonne.fr
+DTSTAMP:20260917T072337Z
+DTSTART:20270116T123000Z
+DTEND:20270116T163000Z
+SUMMARY:Répare café à Ballancourt le 16 Janvier
+LOCATION:2 rue de la mairie 91610 Ballancourt-sur-Essonne
+DESCRIPTION:Un appareil en panne\, un vêtement abimé\, de la couture ? \
+ nvenez nous voir des bénévoles vous aident\, dans la bonne humeur \nDans
+  la limite de nos possibilités : électroportatif ménager\, de bricolage 
+ \, de jardin et divers (électrique et thermique)\, vêtements. (Exclus: g
+ ros électroménager\, informatique\, grosse mécanique \, intervention hor
+ s des ateliers…). \nAdhésion annuelle 10 euros Lieu des ateliers : sall
+ e MNG à Ballancourt\nContact : 06 70 67 65 88 ou repartage@mailo.com\nInsc
+ ription : https://repartage.sitew.fr/
+URL:https://valessonne.fr/agenda/atelier-collaboratif-de-reparation-2
+END:VEVENT
+BEGIN:VEVENT
+UID:11595@valessonne.fr
+DTSTAMP:20261124T092516Z
+DTSTART:20270123T170000Z
+DTEND:20270123T210000Z
+SUMMARY:Dark trail VI
+LOCATION:gymnase Jeau Ségalard Cerny 91590 91590 Cerny
+DESCRIPTION:Course  (16 km) et marche (11 km)\, en nocturne\, à la lueur 
+ des frontales\ndépart marche : 18 h\ndépart course : 18h30\n \nCircuit t
+ otal forêt\npas de chronométrage\nravito final compris dans le prix !\nin
+ scriptions sur protiming à partir du 1er décembre 2026\nInscription : htt
+ p://protiming.fr
+URL:https://valessonne.fr/agenda/dark-trail-vi
+END:VEVENT
+BEGIN:VEVENT
+UID:11646@valessonne.fr
+DTSTAMP:20261203T085539Z
+DTSTART:20270228T073000Z
+DTEND:20270228T173000Z
+SUMMARY:Compétition d'apnée à Mennecy
+LOCATION:64 boulevard Charles De Gaulle 91540 Mennecy
+DESCRIPTION:1er Défi Apnée Orquoise à Mennecy\nL’Aquastade du Val d’
+ Essonne accueille le 1er Défi Apnée Orquoise\, le dimanche 28 février 20
+ 27. Organisé à la mémoire de Denis Collignon\, cet événement proposera
+  plusieurs épreuves sélectives d’apnée en bassin de 50 mètres.\nLes p
+ articipants pourront se mesurer à différentes disciplines :\nSTA : apnée
+  statique \;\nDYN : apnée dynamique monopalme \;\nDYNB : apnée dynamique 
+ en bi-palmes \;\nDNF : apnée dynamique sans palmes \;\n4 × 50 m.\nDimanch
+ e 28 février 2027\, de 9h à 19h\nLieu : Aquastade du Val d’Essonne\, Me
+ nnecy.\nUne restauration sera proposée sur place.\nCompétition sélective
+  pour les championnats de France (performances réalisées enregistrées of
+ ficiellement)Compétition inclusive ouverte aux handicapés.
+URL:https://valessonne.fr/agenda/competition-dapnee-28-fevrier-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:10884@valessonne.fr
+DTSTAMP:20260610T142640Z
+DTSTART:20270701T080000Z
+DTEND:20270701T143000Z
+SUMMARY:Événement : La Caravane du CROS s'installe à Ballancourt le 1er 
+ juillet !
+DESCRIPTION:La ville de Ballancourt-sur-Essonne\, en partenariat avec le Co
+ mité Régional Olympique et Sportif (CROS) Île-de-France\, vous invite à
+  découvrir "La Caravane du CROS"\, le mercredi 1er juillet 2026.\nCe proje
+ t itinérant d'animation et de sensibilisation va à la rencontre des publi
+ cs franciliens. Son objectif ? Promouvoir la pratique sportive au quotidien
+ \, transmettre les valeurs fondamentales de l'Olympisme et créer du lien e
+ ntre les différents acteurs du sport sur notre territoire.\nRendez-vous au
+  Gymnase Pierre Denize pour profiter d'une journée d'activités gratuites 
+ :\nOlympisme et Paralympisme : Un espace d’exposition et d’animation in
+ teractif pour vous plonger au cœur de l'histoire des Jeux.\nPrévention et
+  Secourisme : Un atelier pratique animé par la Croix-Rouge pour s'initier 
+ aux gestes de premiers secours.\nCitoyenneté et Respect : Un atelier consa
+ cré à la découverte de l'arbitrage\, proposé par l'AFCAM.\nInformations
+  pratiques :\nDate : Mercredi 1er juillet 2026 de 10h à 16h30\nLieu : Gymn
+ ase Pierre Denize\, Ballancourt-sur-Essonne\nPublic : Accessible à tous (f
+ amilles\, jeunes\, seniors\, licenciés ou non)\nTarif : Gratuit\nVenez par
+ tager un moment convivial autour des valeurs du sport !
+URL:https://valessonne.fr/agenda/evenement-la-caravane-du-cros-sinstalle-a-
+ ballancourt-le-1-er-juillet
+END:VEVENT
+BEGIN:VEVENT
+UID:11025@valessonne.fr
+DTSTAMP:20260701T135626Z
+DTSTART:20270716T130000Z
+DTEND:20260716T173000Z
+SUMMARY:Collecte de don du sang à Ballancourt-sur-Essonne
+DESCRIPTION:L'Établissement Français du Sang (EFS) organise une nouvelle 
+ collecte de sang dans notre commune. Les réserves de sang sont précieuses
+ \, chaque don compte et peut sauver des vies.\nInformations pratiques :\nDa
+ te : Jeudi16 juillet 2026\nHoraires : De 15h à 19h30\nLieu : Salle Varache
+  (Salle des fêtes)\nConditions pour donner votre sang :\nÊtre âgé(e) de
+  18 à 70 ans.\nPeser au minimum 50 kg.\nSe munir obligatoirement d'une pi
+ èce d'identité.\nVérifier les contre-indications majeures (maladie réce
+ nte\, voyage\, tatouage récent...).\nRéservation obligatoire : Afin de ga
+ rantir la fluidité de l'accueil\, l'inscription préalable est indispensab
+ le. Prenez rendez-vous directement sur la plateforme de l'EFS : mon-rdv-don
+ desang.efs.sante.fr.\n 
+URL:https://valessonne.fr/agenda/collecte-de-don-du-sang-le-jeudi-16-juille
+ t-2026-salle-varache-ballancourt-sur-essonne
+END:VEVENT
+END:VCALENDAR

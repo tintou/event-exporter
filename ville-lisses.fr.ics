@@ -1,0 +1,602 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//event-exporter//lisses//FR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Agenda Lisses
+X-WR-TIMEZONE:Europe/Paris
+BEGIN:VTIMEZONE
+TZID:Europe/Paris
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:39933@ville-lisses.fr
+DTSTAMP:20261204T131430Z
+DTSTART;TZID=Europe/Paris:20261211T183000
+DTEND;TZID=Europe/Paris:20261211T203000
+SUMMARY:Café des Parents
+LOCATION:Maison de la Jeunesse\, 91090 Lisses
+CATEGORIES:Jeunesse
+DESCRIPTION:Le 11 décembre 2026 18h30 à 20h30\nCafé des Parents : Les é
+ crans ? Apprendre à s’en servir\, ne pas les subir !☕📱\nAujourd’h
+ ui\, le numérique fait partie intégrante du quotidien de nos enfants… e
+ t du nôtre. Entre réseaux sociaux\, jeux vidéo\, smartphones et temps d
+ ’écran\, il n’est pas toujours simple de trouver le bon équilibre.\n
+ 💬 L’Info Jeunes vous invite à un Café des Parents autour d’un suje
+ t plus que jamais d’actualité : « Les écrans ? Apprendre à s’en ser
+ vir\, ne pas les subir ! »\nCette soirée d’échange s’inscrit dans la
+  continuité de notre ouverture de saison culturelle et propose un temps de
+  réflexion convivial autour de nos pratiques numériques\, de notre parent
+ alité et des défis que soulève la place grandissante des écrans dans no
+ s vies.\n🎙️ Pour enrichir les échanges\, nous aurons le plaisir d’a
+ ccueillir un intervenant du CRIPS (Centre Régional d’Information et de P
+ révention en Santé)\, qui apportera son expertise et répondra aux questi
+ ons des participants.\n👨‍👩‍👧‍👦 Un moment d’écoute\, de
+  partage et de discussion pour mieux comprendre les usages du numérique et
+  accompagner nos enfants au quotidien.\nInscrivez-vous en scannant le QR co
+ de ci-dessous.\n📅 Vendredi 11 décembre\n🕒 De 18h30 à 20h30\n📍 Ma
+ ison de la jeunesse\n✅ Entrée libre et ouverte à tous les parents.\nhtt
+ ps://www.ville-lisses.fr/evenement/cafe-des-parents-2/
+URL:https://www.ville-lisses.fr/evenement/cafe-des-parents-2/
+STATUS:CONFIRMED
+CLASS:PUBLIC
+LAST-MODIFIED:20261204T131430Z
+X-ALT-DESC;FMTTYPE=text/html:<p>Le 11 décembre 2026 18h30 à 20h30</p> <p>
+ Café des Parents : Les écrans ? Apprendre à s&rsquo\;en servir\, ne pas 
+ les subir !☕📱</p> <p>Aujourd’hui\, le numérique fait partie intégr
+ ante du quotidien de nos enfants&#8230\; et du nôtre. Entre réseaux socia
+ ux\, jeux vidéo\, smartphones et temps d&rsquo\;écran\, il n&rsquo\;est p
+ as toujours simple de trouver le bon équilibre.</p> <p>💬 L&rsquo\;Info 
+ Jeunes vous invite à un Café des Parents autour d&rsquo\;un sujet plus qu
+ e jamais d&rsquo\;actualité : « Les écrans ? Apprendre à s&rsquo\;en se
+ rvir\, ne pas les subir ! »</p> <p>Cette soirée d&rsquo\;échange s&rsquo
+ \;inscrit dans la continuité de notre ouverture de saison culturelle et pr
+ opose un temps de réflexion convivial autour de nos pratiques numériques\
+ , de notre parentalité et des défis que soulève la place grandissante de
+ s écrans dans nos vies.</p> <p>🎙️ Pour enrichir les échanges\, nous 
+ aurons le plaisir d&rsquo\;accueillir un intervenant du CRIPS (Centre Régi
+ onal d&rsquo\;Information et de Prévention en Santé)\, qui apportera son 
+ expertise et répondra aux questions des participants.</p> <p>👨‍👩
+ ‍👧‍👦 Un moment d&rsquo\;écoute\, de partage et de discussion pou
+ r mieux comprendre les usages du numérique et accompagner nos enfants au q
+ uotidien.</p> <p>Inscrivez-vous en scannant le QR code ci-dessous.</p> <p>
+ 📅 Vendredi 11 décembre</p> <p>🕒 De 18h30 à 20h30</p> <p>📍 Maison
+  de la jeunesse</p> <p>✅ Entrée libre et ouverte à tous les parents.</p
+ >
+ATTACH;FMTTYPE=image/png:https://tintou.github.io/event-exporter/images/c4b
+ fb2f86e669c009d926ff47bb4a64a2b5c6993.png
+END:VEVENT
+BEGIN:VEVENT
+UID:39837@ville-lisses.fr
+DTSTAMP:20261124T124452Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20270131
+SUMMARY:Téléthon 2026 à Lisses : un élan de solidarité\, de partage et
+  de convivialité !
+CATEGORIES:Solidarité
+DESCRIPTION:Du 07 novembre 2026 au 30 janvier 2027\nChaque année\, les Lis
+ sois se mobilisent pour soutenir la recherche et les familles concernées p
+ ar les maladies génétiques. Associations\, clubs sportifs\, services muni
+ cipaux et bénévoles unissent leurs forces pour proposer un programme rich
+ e en animations\, spectacles\, défis sportifs et moments festifs. Venez no
+ mbreux participer aux événements organisés dans toute la ville et contri
+ buer\, à votre manière\, à cette belle chaîne de solidarité. L’inté
+ gralité des dons récoltés sera reversée au profit du Téléthon.\n🎉 
+ Le programme des animations\nSamedi 7 novembre à 20h\nPep’s Voice 6\, pr
+ oposé par l’association Pep’s Harmony 📍 Salle Gérard Philipe\nDima
+ nche 29 novembre\n8h à 23h : Tournoi de Poker organisé par le Poker Club 
+ de Lisses 📍 Salle Cocteau\nJeudi 3 décembre de 16h30 à 18h30\nVente de
+  crêpes à la Maison de l’Enfance\nVendredi 4 décembre\n18h à minuit :
+  Grand jeu du Loup-Garou géant organisé par le Club de Badminton de Lisse
+ s 📍 Salle de gymnastique du Long Rayage\n18h à minuit : Soirée jeux de
+  société organisé par le Club de Badminton de Lisses  📍 Grande salle 
+ du gymnase du Long Rayage\n20h à 23h30 : Soirée matchs avec le Volley-Bal
+ l Lissois 📍 Gymnase Jean Moulin\nSamedi 5 décembre\n10h à 12h : Match 
+ parents-enfants avec le Handball Club de Lisses 📍 Gymnase du Long Rayage
+ \n14h à 16h : Projection d’un court-métrage sur l’inclusion par l’A
+ LSH 📍 Salle Gérard Philipe\n15h à 17h : Tombola du Téléthon organis
+ ée par l’Association Saint-Germain 📍 Église Saint-Germain\n16h à 18
+ h : Animation solidaire défis aquatiques à la Piscine 📍Piscine du Long
+  Rayage\n17h à 21h : Loto solidaire du Téléthon 📍 Gymnase Jean Moulin
+  ☎️ Réservation : 01 71 63 11 54 ou 06 14 08 22 53\nDimanche 6 décemb
+ re\nLa Boulangerie du Téléthon\, proposée par le Conseil Municipal des J
+ eunes\nMercredi 9 décembre de 9h30 à 11h\nAteliers tournants proposés pa
+ r le service ALSH 📍 Centre Jacques Prévert\nSamedi 12 décembre de 14h 
+ à 20h\nConcours de pétanque organisé par l’AS Pétanque de Lisses 📍
+  Boulodrome\n🤸 Vendredi 29 janvier de 18h à 22h\nFête des Arts et du M
+ ouvement et tombola solidaire réunissant :Grapplisses Brazilian Jiu-Jitsu\
+ nGymnastique Sportive de Lisses\nJeunesse au Grand Cœur\nKaraté Club Liss
+ ois\nBoxing Club Lissois\nLibre Style\nLisses Sport Judo\nLisses Taekwondo\
+ n📍 Gymnase du Long Rayage\n👉  Sans oublier\, comme chaque année\, la
+  🏃‍♂️ Course du Muscle organisée par l’École Frédéric Mistra
+ l\, un bel événement placé sous le signe du sport et de la solidarité\n
+ ❤️ Ensemble pour le Téléthon !\nQue vous soyez sportif\, joueur\, dan
+ seur\, gourmand ou simple visiteur\, chaque participation compte. Rejoignez
+ -nous pour faire avancer la recherche et partager de beaux moments de solid
+ arité à Lisses ! ✨\nhttps://www.ville-lisses.fr/evenement/telethon-2026
+ /
+URL:https://www.ville-lisses.fr/evenement/telethon-2026/
+STATUS:CONFIRMED
+CLASS:PUBLIC
+LAST-MODIFIED:20261124T124452Z
+X-ALT-DESC;FMTTYPE=text/html:<p>Du 07 novembre 2026 au 30 janvier 2027</p> 
+ <p>Chaque année\, les Lissois se mobilisent pour soutenir la recherche et 
+ les familles concernées par les maladies génétiques. Associations\, club
+ s sportifs\, services municipaux et bénévoles unissent leurs forces pour 
+ proposer un programme riche en animations\, spectacles\, défis sportifs et
+  moments festifs. Venez nombreux participer aux événements organisés dan
+ s toute la ville et contribuer\, à votre manière\, à cette belle chaîne
+  de solidarité. <strong>L&rsquo\;intégralité des dons récoltés sera re
+ versée au profit du Téléthon.</strong></p> <h2>🎉 Le programme des ani
+ mations</h2> <h3>Samedi 7 novembre à 20h</h3> <ul> <li><strong>Pep&rsquo\;
+ s Voice 6</strong>\, proposé par l&rsquo\;association <em>Pep&rsquo\;s Har
+ mony</em> 📍 Salle Gérard Philipe</li> </ul> <h3>Dimanche 29 novembre</h
+ 3> <ul> <li><strong>8h à 23h</strong> : Tournoi de Poker organisé par le 
+ <em>Poker Club de Lisses</em> 📍 Salle Cocteau</li> </ul> <h3>Jeudi 3 dé
+ cembre de 16h30 à 18h30</h3> <ul> <li>Vente de crêpes à la <em>Maison de
+  l&rsquo\;Enfance</em></li> </ul> <h3>Vendredi 4 décembre</h3> <ul> <li><s
+ trong>18h à minuit</strong> : Grand jeu du <strong>Loup-Garou géant</stro
+ ng> organisé par le <em>Club de Badminton de Lisses</em> 📍 Salle de gym
+ nastique du Long Rayage</li> <li><strong>18h à minuit</strong> : Soirée j
+ eux de société organisé par le <em>Club de Badminton de Lisses</em> 📍
+  Grande salle du gymnase du Long Rayage</li> <li><strong>20h à 23h30</stro
+ ng> : Soirée matchs avec le <em>Volley-Ball Lissois</em> 📍 Gymnase Jean
+  Moulin</li> </ul> <h3>Samedi 5 décembre</h3> <ul> <li><strong>10h à 12h<
+ /strong> : Match parents-enfants avec le <em>Handball Club de Lisses</em> 
+ 📍 Gymnase du Long Rayage</li> <li><strong>14h à 16h</strong> : Projecti
+ on d&rsquo\;un court-métrage sur l&rsquo\;inclusion par l&rsquo\;ALSH 📍
+  Salle Gérard Philipe</li> <li><strong>15h à 17h</strong> : Tombola du T
+ éléthon organisée par l&rsquo\;Association Saint-Germain 📍 Église Sa
+ int-Germain</li> <li><strong>16h à 18h</strong> : Animation solidaire déf
+ is aquatiques à <em>la Piscine</em> 📍Piscine du Long Rayage</li> <li><s
+ trong>17h à 21h</strong> : <strong>Loto solidaire du Téléthon</strong> 
+ 📍 Gymnase Jean Moulin ☎️ Réservation : 01 71 63 11 54 ou 06 14 08 2
+ 2 53</li> </ul> <h3>Dimanche 6 décembre</h3> <ul> <li><strong>La Boulanger
+ ie du Téléthon</strong>\, proposée par le Conseil Municipal des Jeunes</
+ li> </ul> <ul></ul> <h3>Mercredi 9 décembre de 9h30 à 11h</h3> <ul> <li>A
+ teliers tournants proposés par le service ALSH 📍 Centre Jacques Préver
+ t</li> </ul> <h3>Samedi 12 décembre de 14h à 20h</h3> <ul> <li>Concours d
+ e pétanque organisé par l&rsquo\;<em>AS Pétanque de Lisses</em> 📍 Bou
+ lodrome</li> </ul> <h3>🤸 Vendredi 29 janvier de 18h à 22h</h3> <ul> <li
+ ><strong>Fête des Arts et du Mouvement</strong> et tombola solidaire réun
+ issant :<ul><li>Grapplisses Brazilian Jiu-Jitsu</li></ul></li> <li><ul><li>
+ Gymnastique Sportive de Lisses</li></ul></li> <li><ul><li>Jeunesse au Grand
+  Cœur</li></ul></li> <li><ul><li>Karaté Club Lissois</li></ul></li> <li><
+ ul><li>Boxing Club Lissois</li></ul></li> <li><ul><li>Libre Style</li></ul>
+ </li> <li><ul><li>Lisses Sport Judo</li></ul></li> <li><ul><li>Lisses Taekw
+ ondo</li></ul>📍 Gymnase du Long Rayage</li> </ul> <p>👉 <strong>Sans o
+ ublier</strong>\, comme chaque année\, la <strong>🏃‍♂️</strong> <
+ strong>Course du Muscle organisée par l&rsquo\;École Frédéric Mistra</s
+ trong>l\, un bel événement placé sous le signe du sport et de la solidar
+ ité</p> <h3>❤️ Ensemble pour le Téléthon !</h3> <p>Que vous soyez sp
+ ortif\, joueur\, danseur\, gourmand ou simple visiteur\, chaque participati
+ on compte. Rejoignez-nous pour faire avancer la recherche et partager de be
+ aux moments de solidarité à Lisses ! ✨</p>
+END:VEVENT
+BEGIN:VEVENT
+UID:39753@ville-lisses.fr
+DTSTAMP:20261126T140921Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261213
+SUMMARY:Marché de Noël « Lisses Enchanté » les 11 et 12 décembre
+LOCATION:Mail de l'Île de France\, 91090 Lisses
+CATEGORIES:Évènement
+DESCRIPTION:Du 11 au 12 décembre 2026\nÀ l’approche des fêtes de fin d
+ ’année\, la Ville de Lisses vous donne rendez-vous pour la toute premiè
+ re édition de son marché de Noël « Lisses Enchanté »\, les vendredi 1
+ 1 et samedi 12 décembre 2026\, au Mail de l’Île-de-France.\nDans une am
+ biance chaleureuse et festive\, de nombreux exposants seront présents pour
+  vous faire découvrir des produits du terroir\, des créations artisanales
+  et des idées cadeaux locales.\nLe Secours populaire participera égalemen
+ t à l’événement en organisant une collecte de jouets au profit des fam
+ illes les plus démunies\, afin de faire vivre l’esprit de solidarité pr
+ opre à cette période de l’année.\nTout au long du week-end\, de nombre
+ uses animations viendront enrichir ce rendez-vous festif. Les visiteurs pou
+ rront profiter des stands de restauration\, découvrir les produits des exp
+ osants et dénicher des idées cadeaux originales. Un carrousel\, des balad
+ es en calèche\, des animations pour petits et grands ainsi que des rencont
+ res avec le Père Noël viendront compléter le programme.\nLes festivités
+  débuteront le vendredi à partir de 17h avec l’inauguration officielle 
+ du marché de Noël\, suivie de l’illumination du sapin en présence du P
+ ère Noël et des enfants. Les visiteurs pourront ensuite flâner dans les 
+ allées du marché et profiter des animations jusqu’à 22h.\nLe samedi\, 
+ le marché ouvrira ses portes dès 10h. Tout au long de la journée\, les f
+ amilles pourront participer aux animations proposées\, assister aux specta
+ cles de rue et partager des moments privilégiés avec le Père Noël.\nTem
+ ps fort de ce week-end féérique\, une retraite aux lampions s’élancera
+  à 19h avant un feu d’artifice\, tiré à 20h au lac Léonard-de-Vinci\,
+  qui viendra clôturer cette première édition du marché de Noël « Liss
+ es Enchanté » dans une ambiance magique et conviviale.\nUn programme rich
+ e en spectacles et animations sur deux jours\nVendredi 11 décembre :\n17h 
+    : Ouverture et inauguration officielle du marché de Noël\n17h15 : Arri
+ vée du Père Noël\n17h15 : Illumination du sapin avec le Père Noël et l
+ es enfants\n17h20 : Flash mob de Noël animé par Élodie et Pauline\n17h30
+  : Ouverture des stands\, de l’espace du Père Noël et du carrousel\n17h
+ 30 : Exposition du village de Noël de Monsieur Fovet\n18h     : « Jouons 
+ en famille » dans le hall du Centre culturel\n18h-19h30 : Mme Odile Demoug
+ in\, conteuse animera une séance de lecture de contes à l’auditorium du
+  Centre culturel\n22h    : Fermeture du marché\nSamedi 12 décembre :\n10h
+  : Ouverture du marché\n10h à 12h : Décoration de sablés de Noël\, cr
+ éation de sucettes en chenilles à tortiller\, réalisation de petits sapi
+ ns en origami\n10h30 à 11h30 : Distribution de chocolats aux enfants lisso
+ is\n10h à 12h : Carrousel\n10h à 18h : Exposition du village de Noël de 
+ Monsieur Fovet\n13h à 16h : Décoration de sablés de Noël\, création de
+  sucettes en chenilles à tortiller\, réalisation de petits sapins en orig
+ ami\n13h à 16h : Promenades en calèche pour le public\n14h à 15h30 : Dis
+ tribution de chocolats aux enfants lissois\n14h à 14h45 : Groupe Cosy-Swin
+ g Factory (Jazz en déambulation )\n14h30 à 18h30 : Carrousel\n16h à 16h4
+ 5 : Groupe Cosy-Swing Factory\n16h à 17h30 : Spectacle tout public (à par
+ tir de 8 ans) proposé par la médiathèque Colette : « Une fois pour tout
+ e… » de Catherine Pallaro. Sur réservation auprès de la Médiathèque 
+ Colette au 01 69 11 48 80\n17h à 19h : Promenades en calèche pour le publ
+ ic\n Temps forts de la soirée\n18h45 : Distribution des lampions\n19h : Re
+ traite aux lampions (départ Long Rayage\, arrivée au lac Léonard-de-Vinc
+ i) accompagnée du Père Noël et du Groupe Cosy-Swing Factory\n20h : Feu d
+ ’artifice au lac Léonard-de-Vinci\n20h : Clôture du marché\nhttps://ww
+ w.ville-lisses.fr/evenement/marche-de-noel-lisses-enchante-les-11-et-12-dec
+ embre/
+URL:https://www.ville-lisses.fr/evenement/marche-de-noel-lisses-enchante-le
+ s-11-et-12-decembre/
+STATUS:CONFIRMED
+CLASS:PUBLIC
+LAST-MODIFIED:20261126T140921Z
+X-ALT-DESC;FMTTYPE=text/html:<p>Du 11 au 12 décembre 2026</p> <p>À l’ap
+ proche des fêtes de fin d’année\, la Ville de Lisses vous donne rendez-
+ vous pour la toute première édition de son marché de Noël <strong>« Li
+ sses Enchanté »</strong>\, les <strong>vendredi 11 et samedi 12 décembre
+  2026</strong>\, au Mail de l’Île-de-France.</p> <p>Dans une ambiance ch
+ aleureuse et festive\, de nombreux exposants seront présents pour vous fai
+ re découvrir des produits du terroir\, des créations artisanales et des i
+ dées cadeaux locales.</p> <p>Le <strong>Secours populaire</strong> partici
+ pera également à l’événement en organisant une collecte de jouets au 
+ profit des familles les plus démunies\, afin de faire vivre l’esprit de 
+ solidarité propre à cette période de l’année.</p> <p>Tout au long du 
+ week-end\, de nombreuses animations viendront enrichir ce rendez-vous festi
+ f. Les visiteurs pourront profiter des stands de restauration\, découvrir 
+ les produits des exposants et dénicher des idées cadeaux originales. Un c
+ arrousel\, des balades en calèche\, des animations pour petits et grands a
+ insi que des rencontres avec le Père Noël viendront compléter le program
+ me.</p> <p>Les festivités débuteront le v<strong>endredi à partir de 17h
+  avec l’inauguration officielle</strong> <strong>du marché de Noël</str
+ ong>\, suivie de l’illumination du sapin en présence du Père Noël et d
+ es enfants. Les visiteurs pourront ensuite flâner dans les allées du marc
+ hé et profiter des animations jusqu’à 22h.</p> <p>Le samedi\, le march
+ é ouvrira ses portes dès 10h. Tout au long de la journée\, les familles 
+ pourront participer aux animations proposées\, assister aux spectacles de 
+ rue et partager des moments privilégiés avec le Père Noël.</p> <p>Temps
+  fort de ce week-end féérique\, une retraite aux lampions s’élancera 
+ à 19h avant <strong>un feu d’artifice</strong>\, tiré à <strong>20h au
+  lac Léonard-de-Vinci</strong>\, qui viendra clôturer cette première éd
+ ition du <strong>marché de Noël « Lisses Enchanté »</strong> dans une 
+ ambiance magique et conviviale.</p> <h3>Un programme riche en spectacles et
+  animations sur deux jours</h3> <h4><strong>Vendredi 11 décembre&nbsp\;:</
+ strong></h4> <ul> <li><strong>17h </strong> : Ouverture et inauguration off
+ icielle du marché de Noël</li> <li><strong>17h15</strong> : Arrivée du P
+ ère Noël</li> <li><strong>17h15</strong> : Illumination du sapin avec le 
+ Père Noël et les enfants</li> <li><strong>17h20</strong> : Flash mob de N
+ oël animé par Élodie et Pauline</li> <li><strong>17h30</strong> : Ouvert
+ ure des stands\, de l’espace du Père Noël et du carrousel</li> <li><str
+ ong>17h30</strong> : Exposition du village de Noël de Monsieur Fovet</li> 
+ <li><strong>18h </strong> : « Jouons en famille » dans le hall du Centre 
+ culturel</li> <li><strong>18h-19h30 : </strong>Mme Odile Demougin\, conteus
+ e animera une séance de lecture de contes à l’auditorium du Centre cult
+ urel</li> <li><strong>22h </strong> : Fermeture du marché</li> </ul> <h4><
+ strong>Samedi 12 décembre&nbsp\;:</strong></h4> <ul> <li><strong>10h</stro
+ ng> : Ouverture du marché</li> <li><strong>10h à 12h</strong> : Décorati
+ on de sablés de Noël\, création de sucettes en chenilles à tortiller\, 
+ réalisation de petits sapins en origami</li> <li><strong>10h30 à 11h30</s
+ trong> : Distribution de chocolats aux enfants lissois</li> <li><strong>10h
+  à 12h : </strong>Carrousel</li> <li><strong>10h à 18h</strong> : Exposit
+ ion du village de Noël de Monsieur Fovet</li> <li><strong>13h à 16h</stro
+ ng> : Décoration de sablés de Noël\, création de sucettes en chenilles 
+ à tortiller\, réalisation de petits sapins en origami</li> <li><strong>13
+ h à 16h</strong> : Promenades en calèche pour le public</li> <li><strong>
+ 14h à 15h30</strong> : Distribution de chocolats aux enfants lissois</li> 
+ <li><strong>14h à 14h45</strong> : Groupe Cosy-Swing Factory <em>(Jazz en 
+ déambulation )</em></li> <li><strong>14h30 à 18h30</strong> : Carrousel</
+ li> <li><strong>16h à 16h45</strong> : Groupe Cosy-Swing Factory</li> <li>
+ <strong>16h à 17h30</strong> : Spectacle tout public (à partir de 8 ans) 
+ proposé par la médiathèque Colette : <em>« Une fois pour toute… »</e
+ m> de Catherine Pallaro. <em>Sur réservation auprès de la Médiathèque C
+ olette au 01 69 11 48 80</em> </li> <li><strong>17h à 19h</strong> : Prome
+ nades en calèche pour le public</li> </ul> <h3><strong> </strong>Temps for
+ ts de la soirée</h3> <p><strong>18h45</strong> : Distribution des lampions
+ <br><strong>19h</strong> : Retraite aux lampions (<em>départ Long Rayage\,
+  arrivée au lac Léonard-de-Vinci</em>) accompagnée du Père Noël et du 
+ Groupe Cosy-Swing Factory<br><strong>20h</strong> : Feu d’artifice au lac
+  Léonard-de-Vinci<br><strong>20h</strong> : Clôture du marché</p>
+ATTACH;FMTTYPE=image/jpeg:https://tintou.github.io/event-exporter/images/87
+ e0b66fb46fd9fb97677164bdb180dd03f38462.jpg
+END:VEVENT
+BEGIN:VEVENT
+UID:34753@ville-lisses.fr
+DTSTAMP:20261026T091150Z
+DTSTART;VALUE=DATE:20261005
+DTEND;VALUE=DATE:20270629
+SUMMARY:Ateliers santé (Alzheimer)
+LOCATION:Centre communal d'action social\, 91090 Lisses
+CATEGORIES:Santé
+DESCRIPTION:Du 05 octobre 2026 au 28 juin 2027 les lundis de 9h45 à 11h45\
+ nDans le cadre de sa politique de prévention\, la Municipalité et France 
+ Alzheimer vous proposent :\nDes ateliers gratuits de mobilisation cognitive
+  à destination des malades atteints de la maladie d’Alzheimer ou d’une
+  maladie apparentée\nDes ateliers gratuits de gestions du stress et des é
+ motions à destination des aidants\nSur inscriptions auprès de France Alzh
+ eimer au 01 60 88 20 07\nAtelier de mobilisation cognitive – Salle des é
+ lus – 24 rue des Malines –  Les lundis de 9h45 à 11h45\nCet atelier pe
+ ut accueillir entre 04 à 08 participants atteints de la maladie d’Alzhei
+ mer ou d’une maladie apparentée à un stade débutant à modéré. Ce de
+ rnier à lieu sur une durée de 02h00\, une fois tous les 15 jours\, avec u
+ n groupe fixe. Il est animé par un binôme psychologue (spécialisée en n
+ europsychologie ou en gérontologie) et une bénévole formée par l’Unio
+ n nationale. Les objectifs sont donc de travailler les fonctions cognitives
+  actuelles\, de favoriser la vie sociale et ainsi de retrouver l’estime e
+ t la confiance en soi.\nAtelier de gestion du stress et des émotions – S
+ alle de danse – 24 rue des Malines –  Les lundis de 9h45 à 11h45\nIl a
+  pour but d’offrir un temps de répit aux aidants face au stress et à l
+ ’épuisement que peut engendrer l’accompagnement d’un proche atteint 
+ de la maladie d’Alzheimer ou d’une maladie apparentée. Ce dernier est 
+ animé par une psychologue et une sophrologue\, spécialisées dans la mala
+ die d’Alzheimer. Cet atelier permet de réduire également le stress et d
+ ’amener progressivement l’aidant vers un état de bien-être\, par la r
+ elaxation. Il permettra aussi un temps d’échange et de partage\, suivi d
+ ’exercices de relaxation contre le stress.\nhttps://www.ville-lisses.fr/e
+ venement/ateliers-sante-alzheimer/
+URL:https://www.ville-lisses.fr/evenement/ateliers-sante-alzheimer/
+STATUS:CONFIRMED
+CLASS:PUBLIC
+LAST-MODIFIED:20261026T091150Z
+X-ALT-DESC;FMTTYPE=text/html:<p>Du 05 octobre 2026 au 28 juin 2027 les lund
+ is de 9h45 à 11h45</p> <p><strong>Dans le cadre de sa politique de préven
+ tion\, la Municipalité et France Alzheimer vous proposent :</strong>&nbsp\
+ ;</p> <ul> <li><strong>Des ateliers gratuits de mobilisation cognitive </st
+ rong>à destination des malades atteints de la maladie d’Alzheimer ou d
+ ’une maladie apparentée </li> <li><strong>Des ateliers gratuits de gesti
+ ons du stress et des émotions </strong>à destination des aidants </li> <l
+ i><strong>Sur inscriptions auprès de France</strong>&nbsp\;<strong>Alzheim
+ er au&nbsp\;<a>01 60 88 20 07</a></strong></li> </ul> <h3>Atelier de mobili
+ sation cognitive &#8211\; Salle des élus &#8211\; 24 rue des Malines &#821
+ 1\; Les lundis de 9h45 à 11h45</h3> <p>Cet atelier peut accueillir entre 0
+ 4 à 08 participants atteints de la maladie d’Alzheimer ou d’une maladi
+ e apparentée à un stade débutant à modéré. Ce dernier à lieu sur une
+  durée de 02h00\, une fois tous les 15 jours\, avec un groupe fixe. Il est
+  animé par un binôme psychologue (spécialisée en neuropsychologie ou en
+  gérontologie) et une bénévole formée par l’Union nationale. Les obje
+ ctifs sont donc de travailler les fonctions cognitives actuelles\, de favor
+ iser la vie sociale et ainsi de retrouver l’estime et la confiance en soi
+ .</p> <h3>Atelier de gestion du stress et des émotions &#8211\; Salle de d
+ anse &#8211\; 24 rue des Malines &#8211\; Les lundis de 9h45 à 11h45</h3> 
+ <p>Il a pour but d’offrir un temps de répit aux aidants face au stress e
+ t à l’épuisement que peut engendrer l’accompagnement d’un proche at
+ teint de la maladie d’Alzheimer ou d’une maladie apparentée. Ce dernie
+ r est animé par une psychologue et une sophrologue\, spécialisées dans l
+ a maladie d’Alzheimer. Cet atelier permet de réduire également le stres
+ s et d’amener progressivement l’aidant vers un état de bien-être\, pa
+ r la relaxation. Il permettra aussi un temps d’échange et de partage\, s
+ uivi d’exercices de relaxation contre le stress.</p>
+ATTACH;FMTTYPE=image/png:https://tintou.github.io/event-exporter/images/1a5
+ 40ded904595ee9af285c22c25f5a58f558bdb.png
+END:VEVENT
+BEGIN:VEVENT
+UID:39261@ville-lisses.fr
+DTSTAMP:20260820T095815Z
+DTSTART;TZID=Europe/Paris:20270530T170000
+SUMMARY:Quatuor Antarès
+LOCATION:Eglise Saint-Germain\, 91090 Lisses
+CATEGORIES:Culture
+DESCRIPTION:Le 30 mai 2027 17h\nLe Dimanche 30 mai à 17h00 à Église Sain
+ t-Germain\, venez découvrir un ensemble d’exception né de la rencontre 
+ entre les traditions musicales françaises et italiennes. Depuis plus de 25
+  ans\, le Quatuor Antarès partage avec passion les plus belles œuvres du 
+ répertoire classique et romantique.\nAu programme : Mozart\, Beethoven et 
+ Brahms.\nUn moment musical riche en émotions et en partage à ne pas manqu
+ er.\nhttps://www.ville-lisses.fr/evenement/quatuor-antares/
+URL:https://www.ville-lisses.fr/evenement/quatuor-antares/
+STATUS:CONFIRMED
+CLASS:PUBLIC
+LAST-MODIFIED:20260820T095815Z
+X-ALT-DESC;FMTTYPE=text/html:<p>Le 30 mai 2027 17h</p> <p>Le <strong>Dimanc
+ he 30 mai</strong> à <strong>17h00</strong> à <strong>Église Saint-Germa
+ in</strong>\, venez découvrir un ensemble d&rsquo\;exception né de la ren
+ contre entre les traditions musicales françaises et italiennes. Depuis plu
+ s de 25 ans\, le <strong>Quatuor Antarès</strong> partage avec passion les
+  plus belles œuvres du répertoire classique et romantique.</p> <p>Au prog
+ ramme : <strong>Mozart\, Beethoven et Brahms</strong>.</p> <p>Un moment mus
+ ical riche en émotions et en partage à ne pas manquer.</p>
+ATTACH;FMTTYPE=image/png:https://tintou.github.io/event-exporter/images/233
+ f54454ab371a11f240e870adb702113d80d0a.png
+END:VEVENT
+BEGIN:VEVENT
+UID:39189@ville-lisses.fr
+DTSTAMP:20260820T095631Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270330
+SUMMARY:Exposition : Comprendre\, découvrir et agir dans le monde numériq
+ ue
+LOCATION:Centre Culturel Jean Cocteau\, 91090 Lisses
+CATEGORIES:Culture
+DESCRIPTION:Du 01 au 29 mars 2027\nMois thématique\nLe numérique fait auj
+ ourd’hui partie intégrante de notre quotidien : information\, culture\, 
+ communication\, apprentissage ou encore démarches administratives.\nA trav
+ ers ce mois thématique consacré à la Culture et au Numérique\, la munic
+ ipalité vous invite à explorer les enjeux\, les opportunités et les déf
+ is de notre société connectée ainsi que l’impact du numérique sur la 
+ création artistique ou sur notre liberté.\nAutour d’une exposition déd
+ iée à la liberté numérique et aux logiciels libres\, le Centre culturel
+  propose pendant un mois des ateliers\, conférences et projections traitan
+ t l’impact du numérique\, de l’intelligence artificielle et de ses eff
+ ets sur la société\, entre dématérialisation\, déshumanisation et cré
+ ation artistique.\nQue vous soyez curieux\, passionné\, débutant ou utili
+ sateur confirmé\, ce mois thématique est l’occasion de mieux comprendre
+  les transformations numériques qui façonnent notre société et de deven
+ ir un citoyen éclairé dans un monde toujours plus connecté.\nhttps://www
+ .ville-lisses.fr/evenement/exposition-comprendre-decouvrir-et-agir-dans-le-
+ monde-numerique/
+URL:https://www.ville-lisses.fr/evenement/exposition-comprendre-decouvrir-e
+ t-agir-dans-le-monde-numerique/
+STATUS:CONFIRMED
+CLASS:PUBLIC
+LAST-MODIFIED:20260820T095631Z
+X-ALT-DESC;FMTTYPE=text/html:<p>Du 01 au 29 mars 2027</p> <h3>Mois thémati
+ que</h3> <p>Le numérique fait aujourd&rsquo\;hui partie intégrante de not
+ re quotidien : information\, culture\, communication\, apprentissage ou enc
+ ore démarches administratives.</p> <p>A travers ce mois thématique consac
+ ré à la Culture et au Numérique\, la municipalité vous invite à explor
+ er les enjeux\, les opportunités et les défis de notre société connect
+ ée ainsi que l&rsquo\;impact du numérique sur la création artistique ou 
+ sur notre liberté.</p> <p>Autour d&rsquo\;une exposition dédiée à la li
+ berté numérique et aux logiciels libres\, le Centre culturel propose pend
+ ant un mois des ateliers\, conférences et projections traitant l&rsquo\;im
+ pact du numérique\, de l&rsquo\;intelligence artificielle et de ses effets
+  sur la société\, entre dématérialisation\, déshumanisation et créati
+ on artistique.</p> <p>Que vous soyez curieux\, passionné\, débutant ou ut
+ ilisateur confirmé\, ce mois thématique est l&rsquo\;occasion de mieux co
+ mprendre les transformations numériques qui façonnent notre société et 
+ de devenir un citoyen éclairé dans un monde toujours plus connecté.</p>
+ATTACH;FMTTYPE=image/png:https://tintou.github.io/event-exporter/images/094
+ 51ac243845e95f8190d9b9712a99809328051.png
+END:VEVENT
+BEGIN:VEVENT
+UID:39184@ville-lisses.fr
+DTSTAMP:20260820T095533Z
+DTSTART;TZID=Europe/Paris:20270226T203000
+SUMMARY:Chanson « Le Cabaret des Oublié.e.s »
+LOCATION:Salle Gérard Philipe\, 91090 Lisses
+CATEGORIES:Culture
+DESCRIPTION:Le 26 février 2027 à 20h30\nDans un cabaret coloré\, poétiq
+ ue et lumineux\, le patron et ses trois artistes féministes (dont un chien
+ )\, racontent l’injustice\, la misère\, les luttes des femmes\, l’escl
+ avage\, la destruction des ressources…\nAccordéon\, violon\, percussions
+ \, banjolélé et autres bizarreries instrumentales composent les différen
+ ts tableaux de ce cabaret de masques.\n Les quatre personnages\, aux costum
+ es chatoyants et aux caractères bien trempés\, dénoncent l’injustice e
+ n chansons\, se chamaillent\, dansent et nous font passer par toutes les co
+ uleurs de l’émotion.\nLe patron de ce cabaret sera vite débordé par se
+ s artistes femmes\, qui prendront le pouvoir et se feront une joie de le ch
+ anter sur tous les tons.\nDe Beyoncé à Anne Sylvestre\, en passant par Pi
+ erre Perret ou encore les Vulves assassines\, le répertoire est large\, ac
+ tuel.\nQuatre voix harmonisées pour nous faire rire et réfléchir le temp
+ s d’un spectacle.\nDans ce cabaret des Oublié.e.s on regarde le monde d
+ ’aujourd’hui avec poésie et humanité\, le poing levé.\nhttps://www.v
+ ille-lisses.fr/evenement/chanson/
+URL:https://www.ville-lisses.fr/evenement/chanson/
+STATUS:CONFIRMED
+CLASS:PUBLIC
+LAST-MODIFIED:20260820T095533Z
+X-ALT-DESC;FMTTYPE=text/html:<p>Le 26 février 2027 à 20h30</p> <p>Dans un
+  cabaret coloré\, poétique et lumineux\, le patron et ses trois artistes 
+ féministes (dont un chien)\, racontent l&rsquo\;injustice\, la misère\, l
+ es luttes des femmes\, l&rsquo\;esclavage\, la destruction des ressources&#
+ 8230\;</p> <p>Accordéon\, violon\, percussions\, banjolélé et autres biz
+ arreries instrumentales composent les différents tableaux de ce cabaret de
+  masques.</p> <p> Les quatre personnages\, aux costumes chatoyants et aux c
+ aractères bien trempés\, dénoncent l&rsquo\;injustice en chansons\, se c
+ hamaillent\, dansent et nous font passer par toutes les couleurs de l&rsquo
+ \;émotion.</p> <p>Le patron de ce cabaret sera vite débordé par ses arti
+ stes femmes\, qui prendront le pouvoir et se feront une joie de le chanter 
+ sur tous les tons.</p> <p>De Beyoncé à Anne Sylvestre\, en passant par Pi
+ erre Perret ou encore les Vulves assassines\, le répertoire est large\, ac
+ tuel.</p> <p>Quatre voix harmonisées pour nous faire rire et réfléchir l
+ e temps d&rsquo\;un spectacle.</p> <p>Dans ce cabaret des Oublié.e.s on re
+ garde le monde d’aujourd’hui avec poésie et humanité\, le poing levé
+ .</p>
+ATTACH;FMTTYPE=image/png:https://tintou.github.io/event-exporter/images/1f3
+ 9e2d66d7b9c4d25bfc5d1f09db5a36ef9d5c2.png
+END:VEVENT
+BEGIN:VEVENT
+UID:39178@ville-lisses.fr
+DTSTAMP:20260820T095328Z
+DTSTART;TZID=Europe/Paris:20270110T170000
+SUMMARY:Concert : Sine-Cum
+LOCATION:Eglise Saint-Germain\, 91090 Lisses
+CATEGORIES:Culture
+DESCRIPTION:Le 10 janvier 2027 à 17h\n« Chemins »\nL’association Sine-
+ Cum fait rayonner la musique ancienne en s’appuyant sur des sources rigou
+ reuses. Elle invite le public à explorer un répertoire riche et varié\, 
+ couvrant près de 600 ans d’histoire.\nLa musique médiévale\, au coeur 
+ de leur projet\, offre une diversité fascinante : polyphonies vocales et i
+ nstrumentales\, chants sacrés\, mais aussi musiques profanes\, chansons de
+  troubadours et trouvères\, ou encore chansons à danser.\nLeurs programme
+ s puisent leur inspiration dans les manuscrits utilisés dans les églises\
+ , ainsi que dans les mélodies populaires de l’époque.\n« Chemins » re
+ prend les chants de pèlerinage sur les routes de l’Essonne et au-delà. 
+ Il puise dans le répertoire des monodies et polyphonies inspirées des cha
+ nts des pèlerins de Saint-Jacques-de-Compostelle\, qui traversaient le dé
+ partement.\nUne expérience musicale voyageuse\, évoquant les pas et les d
+ anses des pèlerins à travers les siècles.\nhttps://www.ville-lisses.fr/e
+ venement/concert-sine-cum/
+URL:https://www.ville-lisses.fr/evenement/concert-sine-cum/
+STATUS:CONFIRMED
+CLASS:PUBLIC
+LAST-MODIFIED:20260820T095328Z
+X-ALT-DESC;FMTTYPE=text/html:<p>Le 10 janvier 2027 à 17h</p> <h3>« Chemin
+ s »</h3> <p>L&rsquo\;association Sine-Cum fait rayonner la musique ancienn
+ e en s&rsquo\;appuyant sur des sources rigoureuses. Elle invite le public 
+ à explorer un répertoire riche et varié\, couvrant près de 600 ans d&rs
+ quo\;histoire.</p> <p>La musique médiévale\, au coeur de leur projet\, of
+ fre une diversité fascinante : polyphonies vocales et instrumentales\, cha
+ nts sacrés\, mais aussi musiques profanes\, chansons de troubadours et tro
+ uvères\, ou encore chansons à danser.</p> <p>Leurs programmes puisent leu
+ r inspiration dans les manuscrits utilisés dans les églises\, ainsi que d
+ ans les mélodies populaires de l&rsquo\;époque.</p> <p>« Chemins » repr
+ end les chants de pèlerinage sur les routes de l&rsquo\;Essonne et au-del
+ à. Il puise dans le répertoire des monodies et polyphonies inspirées des
+  chants des pèlerins de Saint-Jacques-de-Compostelle\, qui traversaient le
+  département.</p> <p>Une expérience musicale voyageuse\, évoquant les pa
+ s et les danses des pèlerins à travers les siècles.</p>
+ATTACH;FMTTYPE=image/png:https://tintou.github.io/event-exporter/images/3ec
+ 26505108e8e91932baf86d38cd906fb1500f7.png
+END:VEVENT
+BEGIN:VEVENT
+UID:39175@ville-lisses.fr
+DTSTAMP:20260820T095233Z
+DTSTART;TZID=Europe/Paris:20261213T170000
+SUMMARY:Concert : Quatuor Voce
+CATEGORIES:Culture
+DESCRIPTION:Le 13 décembre 2026 à 17h\n« Figure argentines »\nQuatuor 
+ à cordes inventif et généreux\, les Voce créent depuis 20 ans un chemin
+  artistique hors des sentiers battus\, multipliant les aventures au croisem
+ ent des esthétiques et des disciplines.\n Après « Ceci n’est pas un ta
+ ngo »\, ils poursuivent l’exploration des mondes sonores argentins trave
+ rsés par des figures d’hier et d’aujourd’hui.\nAux côtés de leur c
+ omplice de haut vol\, le bandéoniste Jean-Baptiste Henry et du grand guita
+ riste Pablo Marquez\, ils questionnent des chefs-d’œuvre d’Alberto Gin
+ astera en associant à cette figure tutélaire une nouvelle génération de
+  compositeurs comme Fernando Fiszbein et Gabriel Sivak.\nAvec ces figures A
+ rgentines\, les artistes mêlent ingénieusement inspirations savantes et p
+ opulaires\, œuvres originales\, créations ou relectures de thèmes tradit
+ ionnels.\nhttps://www.ville-lisses.fr/evenement/concert-quatuor-voce/
+URL:https://www.ville-lisses.fr/evenement/concert-quatuor-voce/
+STATUS:CONFIRMED
+CLASS:PUBLIC
+LAST-MODIFIED:20260820T095233Z
+X-ALT-DESC;FMTTYPE=text/html:<p>Le 13 décembre 2026 à 17h</p> <h3>« Figu
+ re argentines »</h3> <p>Quatuor à cordes inventif et généreux\, les Voc
+ e créent depuis 20 ans un chemin artistique hors des sentiers battus\, mul
+ tipliant les aventures au croisement des esthétiques et des disciplines.</
+ p> <p> Après « Ceci n&rsquo\;est pas un tango »\, ils poursuivent l&rsqu
+ o\;exploration des mondes sonores argentins traversés par des figures d&rs
+ quo\;hier et d&rsquo\;aujourd&rsquo\;hui.</p> <p>Aux côtés de leur compli
+ ce de haut vol\, le bandéoniste Jean-Baptiste Henry et du grand guitariste
+  Pablo Marquez\, ils questionnent des chefs-d’œuvre d&rsquo\;Alberto Gin
+ astera en associant à cette figure tutélaire une nouvelle génération de
+  compositeurs comme Fernando Fiszbein et Gabriel Sivak.</p> <p>Avec ces fig
+ ures Argentines\, les artistes mêlent ingénieusement inspirations savante
+ s et populaires\, œuvres originales\, créations ou relectures de thèmes 
+ traditionnels.</p>
+ATTACH;FMTTYPE=image/webp:https://tintou.github.io/event-exporter/images/d3
+ 75d5c89a85061edc6d6f95ab2296d47422fca7.webp
+END:VEVENT
+END:VCALENDAR
